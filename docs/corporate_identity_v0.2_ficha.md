@@ -36,9 +36,16 @@ Calidad en diseño y ejecución; rentabilidad mediante aprovechamiento energéti
 | Instalación | Diseñar, planificar, montar, probar y explicar el funcionamiento. Calendario y alcance acordados por proyecto. |
 | Legalización | Gestionar legalización y compensación de excedentes; los plazos de terceros son independientes. |
 | Cobro | Gestionar documentación, justificación y seguimiento para el abono cuando proceda. Sin garantizar concesión, importe o fecha de pago. |
-| Posventa | Atención, garantías y mantenimiento con alcance y plazos propios por concretar. No implica servicio indefinido o ilimitado. |
+| Posventa | Garantías indicadas abajo; cobertura y atención por concretar. No implica mantenimiento ni servicio ilimitado. |
 
 El cierre de gestiones se concreta por expediente; no exige ni garantiza resolución favorable. **Alcance pendiente de confirmar**, no condiciones contractuales aprobadas.
+
+## Garantías indicadas por la empresa
+
+**Obra: 2 años · Inversor: 10 años · Baterías: 10 años · Placas: 12 años.**
+**Producción de placas: 25 años, con «15 % de bajada de producción».**
+
+Pendiente confirmar la referencia y significado de ese 15 %, garante, cobertura y condiciones de cada garantía. No es una promesa de energía anual de la instalación ni de mantenimiento gratuito durante esos plazos. Detalle en el documento de apoyo; sin publicación todavía.
 
 ## Reglas que conservamos
 

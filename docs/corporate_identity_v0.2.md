@@ -170,9 +170,23 @@ El descriptor puede acompañar una presentación o una introducción comercial. 
 | Instalación | Diseño, planificación, montaje, pruebas y explicación de funcionamiento. Fechas y alcance se concretan en cada proyecto. |
 | Legalización y excedentes | Gestionar documentación y trámites correspondientes; plazos y actuaciones de terceros no se controlan íntegramente desde Foralum. |
 | Cobro de ayudas | Gestionar documentación, justificación y seguimiento necesarios para el cobro, cuando proceda y dentro del servicio acordado. El cliente aporta documentación y atiende sus obligaciones. No se garantiza una fecha de abono. |
-| Posventa | Etapa diferenciada: atención, garantías y mantenimiento deberán tener alcance y plazos propios. No se incluye por defecto atención indefinida ni mantenimiento ilimitado. |
+| Posventa | Garantías con los plazos comunicados por la empresa y recogidos a continuación. Atención, mantenimiento, procedimiento de incidencias y condiciones de cobertura deben concretarse; no se incluye servicio ilimitado. |
 
 El cierre documental se define por expediente en el presupuesto o acuerdo: gestiones realizadas, estado, resolución y siguientes pasos si quedan pendientes de terceros. No equivale a garantizar un resultado favorable. Esta tabla es propuesta de alcance, no condiciones contractuales ya aprobadas.
+
+### Garantías comunicadas por la empresa — 11/11/2026
+
+| Elemento | Plazo indicado | Alcance pendiente de precisar |
+|---|---|---|
+| Obra | **2 años** | Qué trabajos y defectos cubre; responsable y fecha de inicio. |
+| Inversor | **10 años** | Equipo/modelo, garante, condiciones y procedimiento de atención. |
+| Baterías | **10 años** | Equipo/modelo, garante y condiciones aplicables; no se deduce una capacidad restante ni un número de ciclos de este plazo. |
+| Placas solares | **12 años** | Cobertura de producto, garante y condiciones. Es distinta de la garantía de producción. |
+| Producción de placas solares | **25 años; «15 % de bajada de producción»**, según la formulación facilitada. | Confirmar si es pérdida máxima acumulada, referencia, magnitud y condiciones de medición. No convertirlo todavía en una promesa de potencia restante o energía anual de la instalación. |
+
+**Estado:** plazos facilitados por la empresa, registrados en la propuesta; no contrastados aún con fichas o certificados de los equipos. No se atribuye automáticamente cada garantía a Foralum o al fabricante. Antes de publicarlos como condiciones definitivas, documentar garante, inicio, cobertura, exclusiones, procedimiento y si incluye mano de obra, desplazamientos y sustituciones.
+
+La duración de una garantía de equipo no equivale por sí sola a mantenimiento incluido o atención gratuita de Foralum durante todo ese plazo. La referencia del 15 % queda expresamente pendiente de confirmación.
 
 ### Condiciones: documento y comunicación independientes
 
@@ -187,7 +201,7 @@ Los siguientes puntos recogen lo explicado por la empresa en la conversación. *
 | Duración de montaje | Habitualmente aproximadamente una semana de trabajos, de lunes a viernes. | No contar una semana desde el anticipo; no convertir el plazo habitual en garantía universal. |
 | Legalización y excedentes | Pruebas y gestión de trámites posteriores a la puesta en marcha. | Alcance y plazos de terceros. |
 | Gestión del cobro | Acompañamiento en los trámites de la subvención durante el proceso burocrático. | Responsabilidades, documentación y límites; resolución y pago dependen del organismo competente. |
-| Atención posterior | No queda definida por esta propuesta. | Acordar mantenimiento, garantías y posventa antes de prometer atención ilimitada o plazos de respuesta. |
+| Atención posterior | Plazos de garantía comunicados en la tabla anterior. | Concretar garante, cobertura, incidencias, mantenimiento y tiempos de respuesta; no deducir atención ilimitada de la duración de la garantía. |
 
 No mezclar «solicitud gratuita» con «instalación gratuita». No presentar el acompañamiento como garantía de concesión o cobro. No trasladar condiciones de una campaña a toda la actividad de la empresa.
 
@@ -408,7 +422,7 @@ Con dirección elegida y nuevo permiso, desarrollar variantes de logo, reglas de
 
 - [ ] Aprobar o ajustar el público principal y el papel de comunidades/empresas.
 - [ ] Aprobar los tres mensajes literales de la ficha ejecutiva como posicionamiento de fase 1.
-- [ ] Precisar el alcance de «acompañamiento de principio a fin» por servicio y su relación con posventa.
+- [ ] Cerrar condiciones y procedimiento de posventa a partir de los plazos comunicados; confirmar el significado y referencia del 15 % de producción.
 - [ ] Confirmar la conservación provisional del lema vigente.
 - [ ] Elegir cuánto del lenguaje ilustrado se mantiene en la variante habitual.
 - [ ] Autorizar, si procede, la exploración gráfica sol + panel u otra alternativa.
@@ -425,6 +439,6 @@ Con dirección elegida y nuevo permiso, desarrollar variantes de logo, reglas de
 
 | Versión | Fecha | Estado | Cambio |
 |---|---|---|---|
-| v0.2, revisión de mensajes | 11/11/2026 | Propuesta, pendiente de aprobación | Recoge los tres mensajes preferidos, refuerza gestión administrativa y subvenciones, delimita el acompañamiento y remite a una ficha ejecutiva. |
+| v0.2, revisión de mensajes | 11/11/2026 | Propuesta, pendiente de aprobación | Recoge los tres mensajes preferidos, el acompañamiento y la ficha ejecutiva; añade plazos de garantía comunicados por la empresa, con la referencia del 15 % pendiente de confirmar. |
 
 **Este documento crea una propuesta separada. No modifica `corporate_identity.md`, la web, los logotipos, las tipografías ni las condiciones de contratación.**
