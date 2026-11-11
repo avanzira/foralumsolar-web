@@ -24,9 +24,9 @@ node --check assets/js/site.js
 
 También disponibles: `npm run build` y `npm test`. No hay dependencias npm de producción.
 
-Fuentes: `assets/config/es.company.json`, `es.services.json`, `es.news.json`, `es.projects.json` (galerías industrial y pública), `image-manifest.json` y `scripts/build-site.py` (composición, localidades y proceso). No editar únicamente el HTML generado: una regeneración lo sustituye.
+Fuentes: `assets/config/es.company.json` (contacto, marca, sedes estructuradas, propuesta y proceso), `es.local-projects.json` (localidades, grupos, capacidades y portadas), `es.services.json`, `es.news.json` (incluye fuente oficial) y `es.projects.json` (galerías industrial y pública), más `image-manifest.json`. `scripts/build-site.py` compone las páginas usando esos datos; `site_data.py` comparte modelos y resolución de referencias `{{campo.subcampo}}`. No editar únicamente el HTML generado: una regeneración lo sustituye.
 
-Los anteriores `assets/js/main.js` y `assets/css/styles.css` se conservan como código legado, pero las páginas nuevas no los cargan. Usan `site.js` y `site.css`.
+Tras las mejoras internas se han retirado `assets/js/main.js`, `assets/css/styles.css` y `assets/config/es.site.json`, sin referencias desde las páginas actuales. Se usan `site.js` y `site.css`.
 
 ## Fotografías
 
@@ -59,3 +59,25 @@ No se garantiza indexación o posicionamiento. Las páginas incluyen contenido p
 - Capturas locales en `output/playwright/` (excluidas de Git).
 - Auditoría de secretos y normalización LF previas a las operaciones Git.
 - Sin envío real del formulario, sin push y sin despliegue.
+
+## Mejoras internas posteriores — 11/11/2026
+
+- Conmutación manual confirmada; comisión de revisión de ayudas negociable y acordada previamente. No se introduce una condición universal de cobro.
+- Teléfono configurado una vez con formato visible: enlaces, WhatsApp y Schema derivan su representación numérica. Dirección visible y Schema parten de la misma dirección estructurada.
+- Contenidos compartidos, propuesta estándar, año, proceso y localidades se mantienen en JSON; las capacidades de cada proyecto son datos históricos independientes de la propuesta comercial.
+- Build/check admiten `--root` para probar sitios temporales; no se añaden páginas de prueba al sitio real.
+- Pruebas sin recuentos fijos, con coherencia de metadatos, contactos y sitemap. Las URLs externas se comprueban sintácticamente, no mediante peticiones reales.
+- `npm test` ejecuta comprobaciones y regresiones sin dependencias de producción. Las pruebas de imágenes se omiten explícitamente si falta Pillow; para ejecutarlas todas: `python3 -m venv /tmp/foralum-tools`, instalar `Pillow==13.0.0` en ese entorno y ejecutar `/tmp/foralum-tools/bin/python -m unittest discover -s tests -v`. También se puede usar `npm run test:images` con un Python que tenga Pillow; ese comando falla si falta la dependencia.
+
+### Nuevas fotografías
+
+1. Añadir originales a la carpeta configurada de cada localidad. En una carpeta con varias instalaciones, utilizar los prefijos definidos en `source_group_prefixes` (Eskoriatza: `16-` y `16W`). Los grupos desconocidos detienen la operación.
+2. Ejecutar `scripts/optimize-images.py` con el Python que tiene Pillow. No modifica ni recorta de nuevo el logo existente.
+3. Los nombres nuevos incorporan una huella del contenido para no colisionar con la numeración anterior. Se conservan las entradas previas del manifiesto y no se sobrescriben destinos existentes.
+4. Una operación interrumpida conserva un diario en `assets/config/.image-import.json`. Volver a ejecutar el mismo comando verifica los destinos y reanuda. No borrar el diario para forzar la ejecución: consultar el error si un original cambió o hay una imagen corrupta.
+5. Todos los WebP se verifican antes de actualizar atómicamente el manifiesto y comenzar a eliminar originales. Una interrupción durante esa limpieza se puede reanudar sin duplicar entradas.
+6. Regenerar y ejecutar pruebas. Para una localidad nueva, añadir su ficha y portada a `es.local-projects.json`. No eliminar URLs publicadas sin planificar redirecciones; el checker detecta páginas antiguas que no estén en el sitemap.
+
+Las pruebas de importación usan archivos temporales e incluyen conversión fallida, imagen corrupta, fallo de escritura del manifiesto, fallo de limpieza, original modificado, importación incremental y segunda ejecución sin cambios. No se han reconvertido las 38 fotos existentes.
+
+Validación de este refactor: 14 regresiones pasadas con Pillow (incluidos destinos existentes y grupos desconocidos); sitio real con siete páginas y 38 fotos comprobado. Chromium: siete páginas a 390, 768 y 1440 px, sin desbordamiento ni errores de JavaScript/recursos. No se han enviado formularios. Ejecutar una sola importación de imágenes a la vez.

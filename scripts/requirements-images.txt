@@ -1,0 +1,2 @@
+# Optional tooling only; static build/check do not require Pillow.
+Pillow==13.0.0

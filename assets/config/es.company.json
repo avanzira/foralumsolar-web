@@ -4,49 +4,33 @@
     "name": "Foralum Solar",
     "title": "FORALUM SOLAR",
     "logo_src": "assets/img/brand/foralum-azul.webp",
-    "logo_alt": "Logo de Foralum Solar"
+    "logo_alt": "Foralum Solar. Energía para un futuro mejor"
   },
   "contact_info": {
     "phone": "+34 623 191 321",
-    "phone_raw": "34623191321",
     "email": "ventas@foralumsolar.es",
-    "whatsapp_text": "Hola Foralum Solar, me gustaría pedir información sobre una instalación fotovoltaica."
+    "whatsapp_text": "Hola, quiero informacion sobre fotovoltaica y Eguzki Hotz"
   },
   "forms": {
     "contact_action": "https://formspree.io/f/mvzzrwej",
-    "contact_subject": "Nuevo contacto desde Foralum Solar"
+    "contact_subject": "Consulta Foralum Solar — Euskadi"
   },
   "zones_label": "Todo Euskadi",
   "meta": {
     "title": "Foralum Solar | Fotovoltaica y baterías en todo Euskadi",
-    "description": "Ayudas Eguzki Hotz y fotovoltaica en Euskadi. Propuesta de 10 kWp y 48 kWh de baterías, con backup. Solicitud de ayuda gratuita y sin compromiso.",
-    "og_image": "https://foralumsolar.es/assets/img/hero/hero-1200.webp",
-    "og_image_alt": "Instalación fotovoltaica en cubierta con paneles solares"
+    "description": "Ayudas Eguzki Hotz y fotovoltaica en Euskadi. Propuesta de {{proposal.pv_kwp}} kWp y {{proposal.battery_kwh}} kWh de baterías, con backup. Solicitud de ayuda gratuita y sin compromiso."
   },
   "computed": {
     "canonical_url": "https://foralumsolar.es/"
   },
   "hero": {
-    "eyebrow": "TODO EUSKADI · INSTALACIONES EN 2027",
-    "title": "Ya están disponibles las ayudas Eguzki Hotz",
+    "eyebrow": "TODO {{area_upper}} · INSTALACIONES EN {{installation_year}}",
     "lead": "Primero solicitamos tu ayuda. Cuando esté aprobada, tú decides si instalas. Gratis y sin compromiso.",
-    "image_alt": "Paneles solares de una instalación real de Foralum Solar en Eskoriatza"
-  },
-  "about": {
-    "lead": "Somos especialistas en instalaciones fotovoltaicas, con más de 10 años de experiencia. Sólo trabajamos con proveedores de la máxima calidad, Tier1.",
-    "cards": [
-      {
-        "title": "Soluciones a medida",
-        "text": "Analizamos el consumo, diseñamos la solución y ejecutamos la instalación con equipos de alta eficiencia."
-      },
-      {
-        "title": "Proyectos llave en mano",
-        "text": "Te entregamos la instalación legalizada y nos ocupamos de todas las gestiones necesarias: industria, subvenciones, etc..."
-      }
-    ]
-  },
-  "projects": {
-    "lead": "Algunos ejemplos representativos por categoría. Si quieres, te enseñamos casos similares al tuyo y te orientamos sobre la mejor solución."
+    "image_alt": "Paneles solares de una instalación real de Foralum Solar en Eskoriatza",
+    "image": "assets/img/projects/residencial/Eskoriatza/eskoriatza-instalacion-1-fotovoltaica-05.webp",
+    "title_prefix": "Ya están disponibles las ayudas",
+    "title_highlight": "Eguzki Hotz",
+    "caption": "Instalación real · Eskoriatza"
   },
   "contact": {
     "lead": "Contacto directo. Instalamos en todo Euskadi.",
@@ -61,43 +45,50 @@
   "locations": [
     {
       "label": "Sede",
-      "contact_line": "Ronda Sur 29, 16200 Motilla del Palancar (Cuenca)",
-      "footer_lines": [
-        "Ronda Sur 29",
-        "16200 Motilla del Palancar",
-        "Cuenca"
-      ]
+      "address": {
+        "streetAddress": "Ronda Sur 29",
+        "postalCode": "16200",
+        "addressLocality": "Motilla del Palancar",
+        "addressRegion": "Cuenca",
+        "addressCountry": "ES"
+      }
     },
     {
       "label": "Delegación Euskadi",
-      "contact_line": "Bista-Eder Kalea 10, 20600 Eibar",
-      "footer_lines": [
-        "Bista-Eder Kalea 10",
-        "20600 Eibar"
-      ]
+      "address": {
+        "streetAddress": "Bista-Eder Kalea 10",
+        "postalCode": "20600",
+        "addressLocality": "Eibar",
+        "addressCountry": "ES"
+      }
     }
   ],
-  "sections": {
-    "about": {
-      "eyebrow": "Sobre nosotros",
-      "title": "Fotovoltaica con calidad y total garantía"
+  "area_served": "Euskadi",
+  "installation_year": 2027,
+  "proposal": {
+    "pv_kwp": 10,
+    "battery_kwh": 48
+  },
+  "workflow": [
+    {
+      "title": "Solicitamos tu ayuda",
+      "description": "Preparamos y tramitamos tu solicitud de subvención de forma gratuita. Sin compromiso de instalar."
     },
-    "services": {
-      "eyebrow": "Servicios",
-      "title": "Fotovoltaica y subvenciones, de principio a fin"
+    {
+      "title": "Tú decides",
+      "description": "Cuando se apruebe la ayuda, decides si instalas el sistema o si renuncias. Sin compromiso."
     },
-    "projects": {
-      "eyebrow": "Proyectos",
-      "title": "Experiencia real en distintos entornos"
+    {
+      "title": "Anticipo y materiales",
+      "description": "Si decides instalar, realizas el primer pago y comenzamos el acopio de materiales. Acordamos contigo la fecha de inicio."
     },
-    "news": {
-      "eyebrow": "Noticias",
-      "title": "Actualidad y subvenciones"
+    {
+      "title": "Una semana en tu casa",
+      "description": "Desde que comenzamos, solemos trabajar de lunes a viernes. Plazo aproximado, según las condiciones del proyecto."
     },
-    "contact": {
-      "eyebrow": "Contacto",
-      "title": "Hablemos de tu proyecto",
-      "form_title": "Envíanos un mensaje"
+    {
+      "title": "Probamos y legalizamos",
+      "description": "Con el sistema funcionando, hacemos las pruebas y gestionamos la legalización y la compensación de excedentes. Estos trámites tienen plazos propios."
     }
-  }
+  ]
 }

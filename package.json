@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "build": "python3 scripts/build-site.py",
-    "test": "python3 scripts/check-site.py"
+    "test": "python3 scripts/check-site.py && python3 -m unittest discover -s tests -v",
+    "test:images": "python3 -c \"import PIL\" && python3 -m unittest discover -s tests -p test_internal.py -v"
   }
 }

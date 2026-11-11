@@ -15,7 +15,7 @@
           "section_id": 1,
           "name": "Fotovoltaica y baterías",
           "slug": "servicio-1",
-          "description": "Nuestra propuesta estándar: 10 kWp de paneles y 48 kWh de almacenamiento. Estudiamos cada vivienda para ajustar el sistema a sus necesidades.",
+          "description": "Nuestra propuesta estándar: {{proposal.pv_kwp}} kWp de paneles y {{proposal.battery_kwh}} kWh de almacenamiento. Estudiamos cada vivienda para ajustar el sistema a sus necesidades.",
           "briefing": "Primeras marcas, cableado sobredimensionado y gestión de carga y descarga orientada a prolongar la vida útil de la instalación."
         },
         {
@@ -23,7 +23,7 @@
           "section_id": 1,
           "name": "Respaldo ante apagones",
           "slug": "servicio-2",
-          "description": "Siempre instalamos un conmutador para que el sistema pueda funcionar en modo backup cuando falla la red.",
+          "description": "Siempre instalamos un conmutador manual para que el sistema pueda funcionar en modo backup cuando falla la red.",
           "briefing": "La potencia, autonomía y los consumos que pueden mantenerse dependen de la configuración y de la carga disponible en las baterías."
         },
         {
@@ -48,7 +48,7 @@
           "name": "Revisión de ayudas denegadas",
           "slug": "servicio-5",
           "description": "¿Otra empresa instaló tu sistema y te han denegado la ayuda? Revisamos el expediente y estudiamos las vías disponibles para intentar recuperarla.",
-          "briefing": "Servicio independiente de gestión documental, sujeto a viabilidad, plazos y comisión acordada previamente. No garantizamos la recuperación ni la concesión."
+          "briefing": "Servicio independiente de gestión documental, sujeto a viabilidad, plazos y comisión negociable y acordada previamente. No garantizamos la recuperación ni la concesión."
         },
         {
           "id": 6,

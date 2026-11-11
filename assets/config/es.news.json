@@ -15,9 +15,10 @@
           "name": "Ya están disponibles las ayudas Eguzki Hotz",
           "slug": "ayudas-eguzki-hotz",
           "date": "2026-11-11",
-          "date_label": "11/11/2026",
-          "description": "El EVE ha abierto el programa Eguzki Hotz para autoconsumo renovable y almacenamiento asociado en Euskadi. Preparamos solicitudes para instalaciones que realizaremos en 2027.",
-          "briefing": "Revisamos la elegibilidad de cada proyecto. La propuesta estándar no implica que toda su capacidad sea subvencionable. Concesión sujeta a las bases y al presupuesto disponible."
+          "date_label": "11 de noviembre de 2026",
+          "description": "El EVE ha abierto el programa Eguzki Hotz para autoconsumo renovable y almacenamiento asociado en Euskadi. Preparamos solicitudes para instalaciones que realizaremos en {{installation_year}}.",
+          "briefing": "Revisamos la elegibilidad de cada proyecto. La propuesta estándar no implica que toda su capacidad sea subvencionable. Concesión sujeta a las bases y al presupuesto disponible.",
+          "source_url": "https://www.eve.eus/programa-de-ayudas/eguzki-hotz-programa-de-ayudas-a-la-generacion-electrica-para-autoconsumo-y-la-electrificacion-de-los-consumos-termicos-mediante-energias-renovables/"
         }
       ]
     }

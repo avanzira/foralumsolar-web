@@ -1,0 +1,91 @@
+[
+  {
+    "slug": "durango",
+    "name": "Durango",
+    "folder": "Durango",
+    "subtitle": "Cubierta y equipos: del panel a la monitorización",
+    "description": "Las fotografías documentan los paneles en cubierta, el inversor, el cableado y la pantalla de monitorización.",
+    "pv_kwp": 10,
+    "battery_kwh": 48,
+    "groups": [
+      1
+    ],
+    "phase": null,
+    "cover": "assets/img/projects/residencial/Durango/durango-fotovoltaica-15.webp"
+  },
+  {
+    "slug": "ermua",
+    "name": "Ermua",
+    "folder": "Ermua",
+    "subtitle": "Fotovoltaica con sistema trifásico",
+    "description": "Una instalación trifásica con almacenamiento. La galería muestra los equipos y el cuadro eléctrico de este proyecto.",
+    "pv_kwp": 10,
+    "battery_kwh": 48,
+    "groups": [
+      1
+    ],
+    "phase": "trifásico",
+    "cover": "assets/img/projects/residencial/Ermua/ermua-fotovoltaica-05.webp"
+  },
+  {
+    "slug": "eskoriatza",
+    "name": "Eskoriatza",
+    "folder": "Eskoriatza",
+    "subtitle": "Dos instalaciones, dos proyectos reales",
+    "description": "Presentamos por separado dos instalaciones realizadas en Eskoriatza. Ambas cuentan con {{pv_kwp}} kWp de fotovoltaica y {{battery_kwh}} kWh de baterías.",
+    "pv_kwp": 10,
+    "battery_kwh": 48,
+    "groups": [
+      1,
+      2
+    ],
+    "phase": null,
+    "cover": "assets/img/projects/residencial/Eskoriatza/eskoriatza-instalacion-1-fotovoltaica-05.webp",
+    "source_group_prefixes": {
+      "16W": 2,
+      "16-": 1
+    }
+  },
+  {
+    "slug": "mallabia",
+    "name": "Mallabia",
+    "folder": "Mallabia",
+    "subtitle": "Autoconsumo para una vivienda",
+    "description": "La galería recoge la vivienda y los equipos instalados para gestionar su energía solar.",
+    "pv_kwp": 10,
+    "battery_kwh": 48,
+    "groups": [
+      1
+    ],
+    "phase": null,
+    "cover": "assets/img/projects/residencial/Mallabia/mallabia-fotovoltaica-03.webp"
+  },
+  {
+    "slug": "maruri-jatabe",
+    "name": "Maruri-Jatabe",
+    "folder": "Maruri",
+    "subtitle": "Paneles sobre estructura en terreno",
+    "description": "Este proyecto combina paneles sobre una estructura en el terreno con los equipos y protecciones que se muestran en la galería.",
+    "pv_kwp": 10,
+    "battery_kwh": 48,
+    "groups": [
+      1
+    ],
+    "phase": null,
+    "cover": "assets/img/projects/residencial/Maruri/maruri-jatabe-fotovoltaica-03.webp"
+  },
+  {
+    "slug": "plentzia",
+    "name": "Plentzia",
+    "folder": "Plentzia",
+    "subtitle": "Fotovoltaica y recarga de vehículo eléctrico",
+    "description": "Las fotografías muestran los equipos de la instalación y el punto de recarga de vehículo eléctrico.",
+    "pv_kwp": 10,
+    "battery_kwh": 48,
+    "groups": [
+      1
+    ],
+    "phase": null,
+    "cover": "assets/img/projects/residencial/Plentzia/plentzia-fotovoltaica-03.webp"
+  }
+]
