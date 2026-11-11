@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "directions": 2,
+  "svg_files": 24,
+  "png_files": 24,
+  "font_families": 2,
+  "favicon_pixels": [
+    32,
+    32
+  ],
+  "presentation_pixels": [
+    1600,
+    3200
+  ],
+  "a4_mm": [
+    210,
+    297
+  ],
+  "matched_scenarios": [
+    "web-header",
+    "budget-a4"
+  ],
+  "original_files_unchanged": 89,
+  "source_integrity": {
+    "missing": [],
+    "changed": []
+  },
+  "glyph_coverage": "Castellano, alfabeto latino de euskera y muestras técnicas comprobados",
+  "limits": [
+    "No comprobación de imprenta, bordado ni vinilo",
+    "Sin aprobación de marca",
+    "Textos SVG no convertidos a contornos",
+    "No búsqueda de marcas similares"
+  ]
+}
