@@ -208,6 +208,12 @@ La fuente concreta depende del sistema operativo. **No es una familia comercial 
 
 Los iconos de WhatsApp o de fabricantes pertenecen a sus identidades respectivas. Sus colores no se incorporan por ello a la paleta Foralum. No presentar marcas de equipos como una certificación, asociación o garantía no confirmada.
 
+### Resaltado de la campaña Eguzki Hotz
+
+El nombre del programa se destaca en el texto visible mediante `<strong class="aid-highlight">`, utilizando azul profundo, fondo azul claro y un subrayado decorativo amarillo. En el H1 se mantiene el Azul Foralum, sin fondo adicional. No se incorporan colores nuevos ni se altera el logotipo.
+
+Este tratamiento es una regla de campaña, no una nueva marca corporativa: no aplicar el resaltado dentro de URLs, metadatos, atributos de imágenes o datos estructurados, ni insertar el nombre en textos sin relación con la ayuda.
+
 ## 9. Fotografía y material comercial
 
 - Priorizar fotografías propias de instalaciones, paneles, baterías, cuadros y acabados reales.

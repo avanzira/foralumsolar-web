@@ -99,6 +99,21 @@ class SiteTests(unittest.TestCase):
         self.assertIn('12 kWp', page)
         self.assertIn('60 kWh', page)
 
+    def test_campaign_markup_and_metadata_on_generated_pages(self) -> None:
+        self.build()
+        for path in [self.root / 'index.html', *(self.root / 'proyectos').rglob('index.html')]:
+            html = path.read_text()
+            page = checker.Page(path)
+            self.assertIn('<strong class="aid-highlight">Eguzki Hotz</strong>', html)
+            self.assertNotIn('<strong', ''.join(page.title))
+            self.assertIn('Eguzki Hotz', page.metadata['description'])
+            self.assertEqual(page.metadata['twitter:title'], ''.join(page.title))
+            self.assertEqual(page.metadata['twitter:description'], page.metadata['description'])
+            graph = page.structured[0]['@graph']
+            webpage = next(entity for entity in graph if entity['@type'] == 'WebPage')
+            self.assertEqual(webpage['mentions']['name'], 'Eguzki Hotz')
+        self.assertIn('Dudas sobre', (self.root / 'index.html').read_text())
+
     def test_unknown_content_reference_stops_build(self) -> None:
         company = self.read('es.company.json')
         company['hero']['lead'] = '{{missing.value}}'
@@ -141,6 +156,25 @@ class SiteTests(unittest.TestCase):
         html = (self.root / 'index.html').read_text()
         self.assertNotIn('<script>alert(1)</script>', html)
         self.assertIn('&lt;/script&gt;', html)
+
+
+class CampaignTests(unittest.TestCase):
+    def test_emphasis_only_changes_visible_text(self) -> None:
+        from content_markup import highlight_campaign
+        source = '<a href="/?q=Eguzki Hotz" aria-label="Eguzki Hotz">Eguzki Hotz &amp; fotovoltaica</a><script>{"name":"Eguzki Hotz"}</script><textarea>Eguzki Hotz</textarea>'
+        result = highlight_campaign(source, 'Eguzki Hotz')
+        self.assertIn('href="/?q=Eguzki Hotz"', result)
+        self.assertIn('aria-label="Eguzki Hotz"', result)
+        self.assertIn('<strong class="aid-highlight">Eguzki Hotz</strong> &amp; fotovoltaica', result)
+        self.assertIn('<script>{"name":"Eguzki Hotz"}</script>', result)
+        self.assertIn('<textarea>Eguzki Hotz</textarea>', result)
+        self.assertEqual(result.count('class="aid-highlight"'), 1)
+        self.assertEqual(highlight_campaign(result, 'Eguzki Hotz'), result)
+
+    def test_uppercase_and_existing_strong(self) -> None:
+        from content_markup import highlight_campaign
+        result = highlight_campaign('<h2>EGUZKI HOTZ</h2><strong>Eguzki Hotz</strong>', 'Eguzki Hotz')
+        self.assertEqual(result, '<h2><strong class="aid-highlight">EGUZKI HOTZ</strong></h2><strong>Eguzki Hotz</strong>')
 
 
 @unittest.skipIf(optimizer is None, 'Pillow not installed; run the image suite with the documented tools environment')

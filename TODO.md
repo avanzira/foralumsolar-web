@@ -45,6 +45,7 @@ Confirmadas por el usuario en esta conversación el 11/11/2026, salvo las direcc
 - [x] Cobertura comercial Euskadi; sede conservada.
 - [x] Servicios en Inicio: fotovoltaica/baterías, backup, cargadores VE, ayudas, revisión de expedientes y legalización/excedentes.
 - [x] Noticia de Eguzki Hotz con enlace oficial, fecha y cautelas de elegibilidad.
+- [x] Resaltado visual de Eguzki Hotz en las siete páginas, acceso desde menú, metadatos reforzados y preguntas contextuales; sin repetición artificial ni garantía de posicionamiento.
 - [x] Seis páginas locales de proyectos:
   - `/proyectos/durango/`
   - `/proyectos/ermua/`

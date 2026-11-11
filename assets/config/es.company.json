@@ -17,7 +17,7 @@
   },
   "zones_label": "Todo Euskadi",
   "meta": {
-    "title": "Foralum Solar | Fotovoltaica y baterías en todo Euskadi",
+    "title": "Ayudas Eguzki Hotz en Euskadi | Foralum Solar",
     "description": "Ayudas Eguzki Hotz y fotovoltaica en Euskadi. Propuesta de {{proposal.pv_kwp}} kWp y {{proposal.battery_kwh}} kWh de baterías, con backup. Solicitud de ayuda gratuita y sin compromiso."
   },
   "computed": {
@@ -72,7 +72,7 @@
   "workflow": [
     {
       "title": "Solicitamos tu ayuda",
-      "description": "Preparamos y tramitamos tu solicitud de subvención de forma gratuita. Sin compromiso de instalar."
+      "description": "Preparamos y tramitamos tu solicitud de ayudas Eguzki Hotz de forma gratuita. Sin compromiso de instalar."
     },
     {
       "title": "Tú decides",
@@ -90,5 +90,22 @@
       "title": "Probamos y legalizamos",
       "description": "Con el sistema funcionando, hacemos las pruebas y gestionamos la legalización y la compensación de excedentes. Estos trámites tienen plazos propios."
     }
-  ]
+  ],
+  "campaign": {
+    "name": "Eguzki Hotz",
+    "faq": [
+      {
+        "question": "¿La solicitud tiene coste o compromiso de instalar?",
+        "answer": "Para nuestras instalaciones, preparamos y tramitamos la solicitud gratuitamente. Una vez aprobada la ayuda, decides si instalas o renuncias, sin compromiso."
+      },
+      {
+        "question": "¿La propuesta de {{proposal.pv_kwp}} kWp y {{proposal.battery_kwh}} kWh recibe siempre la ayuda?",
+        "answer": "No. Revisamos la elegibilidad y la capacidad subvencionable de cada proyecto. La concesión depende de las bases, del presupuesto disponible y de la resolución del organismo competente."
+      },
+      {
+        "question": "¿Las instalaciones ya realizadas de la galería pertenecen a esta convocatoria?",
+        "answer": "Las galerías muestran nuestra experiencia real. No afirmamos que esos proyectos hayan recibido estas ayudas. Estudiamos Eguzki Hotz para tu próxima instalación, prevista para {{installation_year}}."
+      }
+    ]
+  }
 }

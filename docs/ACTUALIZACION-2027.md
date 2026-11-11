@@ -81,3 +81,13 @@ No se garantiza indexación o posicionamiento. Las páginas incluyen contenido p
 Las pruebas de importación usan archivos temporales e incluyen conversión fallida, imagen corrupta, fallo de escritura del manifiesto, fallo de limpieza, original modificado, importación incremental y segunda ejecución sin cambios. No se han reconvertido las 38 fotos existentes.
 
 Validación de este refactor: 14 regresiones pasadas con Pillow (incluidos destinos existentes y grupos desconocidos); sitio real con siete páginas y 38 fotos comprobado. Chromium: siete páginas a 390, 768 y 1440 px, sin desbordamiento ni errores de JavaScript/recursos. No se han enviado formularios. Ejecutar una sola importación de imágenes a la vez.
+
+## Refuerzo de Eguzki Hotz — 11/11/2026
+
+- Resaltado semántico y visual del nombre en el contenido visible de las siete páginas, con colores corporativos y sin modificar atributos, URLs, metadatos ni JSON-LD mediante el resaltador.
+- Acceso a Eguzki Hotz desde el menú; título SEO de Inicio centrado en las ayudas en Euskadi. Las páginas de proyectos conservan títulos técnicos locales e incorporan una mención contextual en su descripción y enlace a las ayudas.
+- Open Graph y metadatos de tarjeta social coherentes; mención semántica del programa y enlace oficial en `WebPage.mentions`, sin presentar a Foralum como organismo concedente.
+- Preguntas visibles sobre gratuidad, elegibilidad y separación entre proyectos previos y próximas instalaciones. No se atribuye una concesión a los proyectos de las galerías. No se ha añadido marcado FAQ ni una página nueva.
+- El énfasis visual no garantiza posiciones. Evitar repetición artificial: [políticas de Google sobre keyword stuffing](https://developers.google.com/search/docs/essentials/spam-policies#keyword-stuffing) y [contenido útil](https://developers.google.com/search/docs/fundamentals/creating-helpful-content).
+- Información del programa contrastada con [la ficha oficial del EVE](https://www.eve.eus/programa-de-ayudas/eguzki-hotz-programa-de-ayudas-a-la-generacion-electrica-para-autoconsumo-y-la-electrificacion-de-los-consumos-termicos-mediante-energias-renovables/). Sin nuevos porcentajes ni importes prometidos.
+- 17 pruebas de regresión completas pasadas, incluidas las de imágenes y las del resaltador.
