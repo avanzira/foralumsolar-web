@@ -182,11 +182,11 @@ El cierre documental se define por expediente en el presupuesto o acuerdo: gesti
 | Inversor | **10 años** | Equipo/modelo, garante, condiciones y procedimiento de atención. |
 | Baterías | **10 años** | Equipo/modelo, garante y condiciones aplicables; no se deduce una capacidad restante ni un número de ciclos de este plazo. |
 | Placas solares | **12 años** | Cobertura de producto, garante y condiciones. Es distinta de la garantía de producción. |
-| Producción de placas solares | **25 años; «15 % de bajada de producción»**, según la formulación facilitada. | Confirmar si es pérdida máxima acumulada, referencia, magnitud y condiciones de medición. No convertirlo todavía en una promesa de potencia restante o energía anual de la instalación. |
+| Rendimiento de placas solares (potencia) | **A los 25 años, al menos el 85 % de la potencia nominal inicial; pérdida máxima acumulada del 15 %.** Interpretación confirmada por la empresa. | Contrastar con el certificado aplicable a cada modelo: garante, condiciones de medición y cobertura. No equivale a garantizar la energía anual de la instalación ni define por sí sola una curva de degradación intermedia. |
 
 **Estado:** plazos facilitados por la empresa, registrados en la propuesta; no contrastados aún con fichas o certificados de los equipos. No se atribuye automáticamente cada garantía a Foralum o al fabricante. Antes de publicarlos como condiciones definitivas, documentar garante, inicio, cobertura, exclusiones, procedimiento y si incluye mano de obra, desplazamientos y sustituciones.
 
-La duración de una garantía de equipo no equivale por sí sola a mantenimiento incluido o atención gratuita de Foralum durante todo ese plazo. La referencia del 15 % queda expresamente pendiente de confirmación.
+La duración de una garantía de equipo no equivale por sí sola a mantenimiento incluido o atención gratuita de Foralum durante todo ese plazo. La empresa confirma que el 15 % es la pérdida máxima acumulada de potencia nominal inicial a los 25 años, equivalente a conservar al menos el 85 %. Esta confirmación no sustituye al certificado de garantía del equipo.
 
 ### Condiciones: documento y comunicación independientes
 
@@ -422,7 +422,8 @@ Con dirección elegida y nuevo permiso, desarrollar variantes de logo, reglas de
 
 - [ ] Aprobar o ajustar el público principal y el papel de comunidades/empresas.
 - [ ] Aprobar los tres mensajes literales de la ficha ejecutiva como posicionamiento de fase 1.
-- [ ] Cerrar condiciones y procedimiento de posventa a partir de los plazos comunicados; confirmar el significado y referencia del 15 % de producción.
+- [x] Confirmar con la empresa la referencia del rendimiento: al menos el 85 % de la potencia nominal inicial a los 25 años.
+- [ ] Cerrar condiciones, certificados aplicables y procedimiento de posventa a partir de los plazos comunicados.
 - [ ] Confirmar la conservación provisional del lema vigente.
 - [ ] Elegir cuánto del lenguaje ilustrado se mantiene en la variante habitual.
 - [ ] Autorizar, si procede, la exploración gráfica sol + panel u otra alternativa.
@@ -439,6 +440,6 @@ Con dirección elegida y nuevo permiso, desarrollar variantes de logo, reglas de
 
 | Versión | Fecha | Estado | Cambio |
 |---|---|---|---|
-| v0.2, revisión de mensajes | 11/11/2026 | Propuesta, pendiente de aprobación | Recoge los tres mensajes preferidos, el acompañamiento y la ficha ejecutiva; añade plazos de garantía comunicados por la empresa, con la referencia del 15 % pendiente de confirmar. |
+| v0.2, revisión de mensajes | 11/11/2026 | Propuesta, pendiente de aprobación | Recoge los tres mensajes preferidos, el acompañamiento y la ficha ejecutiva; añade plazos de garantía comunicados por la empresa, conservando al menos el 85 % de la potencia nominal inicial a los 25 años, según confirmación de la empresa. |
 
 **Este documento crea una propuesta separada. No modifica `corporate_identity.md`, la web, los logotipos, las tipografías ni las condiciones de contratación.**

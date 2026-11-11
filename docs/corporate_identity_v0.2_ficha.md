@@ -43,9 +43,9 @@ El cierre de gestiones se concreta por expediente; no exige ni garantiza resoluc
 ## Garantías indicadas por la empresa
 
 **Obra: 2 años · Inversor: 10 años · Baterías: 10 años · Placas: 12 años.**
-**Producción de placas: 25 años, con «15 % de bajada de producción».**
+**Rendimiento de placas: al menos el 85 % de la potencia nominal inicial a los 25 años (pérdida máxima acumulada del 15 %), confirmado por la empresa.**
 
-Pendiente confirmar la referencia y significado de ese 15 %, garante, cobertura y condiciones de cada garantía. No es una promesa de energía anual de la instalación ni de mantenimiento gratuito durante esos plazos. Detalle en el documento de apoyo; sin publicación todavía.
+Pendiente contrastar certificados, garante, cobertura y condiciones de cada garantía. No es una promesa de energía anual de la instalación ni de mantenimiento gratuito durante esos plazos. Detalle en el documento de apoyo; sin publicación todavía.
 
 ## Reglas que conservamos
 
