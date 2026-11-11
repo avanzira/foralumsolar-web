@@ -9,6 +9,8 @@
 
 ---
 
+**Para aprobar la fase 1:** utilizar la [ficha ejecutiva de una página](corporate_identity_v0.2_ficha.md). Este documento se conserva como apoyo, no como lista completa de decisiones que aprobar ahora.
+
 ## 1. Alcance y estado de las decisiones
 
 Esta propuesta reúne las hipótesis de trabajo de la conversación, el posicionamiento preferido por el usuario y la revisión documental aportada. No constituye una autorización para rediseñar logotipos, elegir fuentes, modificar la web, cambiar condiciones comerciales o publicar nuevas promesas.
@@ -25,9 +27,9 @@ Se distinguen cuatro estados:
 | Evolución de marca | Mejorar el sistema sin una ruptura de identidad. | Propuesto; dirección compartida. |
 | Cliente principal | Propietarios de viviendas en Euskadi. | Hipótesis de trabajo. |
 | Segmentos secundarios | Comunidades y empresas. | Hipótesis; no confirma todos los servicios para cada segmento. |
-| Diferenciación | Rigor técnico, almacenamiento y respaldo, con acompañamiento integral. | Hipótesis de trabajo. |
+| Diferenciación | Rigor técnico, almacenamiento y respaldo, con gestión administrativa y optimización de subvenciones explícitas. | Propuesta para cierre de fase 1. |
 | Beneficio | Tranquilidad y mayor autonomía energética. | Hipótesis; sin prometer independencia total. |
-| Posicionamiento | Texto literal del apartado 2. | Preferido por el usuario. |
+| Posicionamiento | Mensaje principal, argumento técnico y beneficio literales del apartado 2. | Propuesta preferida; pendiente de aprobación de fase 1. |
 | Logo | Simplificado para uso habitual; ilustrado para soportes amplios. | Propuesto; sin variantes nuevas aprobadas. |
 | Colores | Mantener la paleta actual. | Dirección propuesta basada en la identidad vigente. |
 | Lema | Conservar provisionalmente «Energía para un futuro mejor». | Propuesto; el lema existe en el logo actual. |
@@ -37,50 +39,36 @@ La numeración **v0.2 identifica este borrador**, no una revisión regresiva del
 
 ## 2. Ficha de posicionamiento
 
-### Público prioritario
+Resumen para decisión en la [ficha ejecutiva](corporate_identity_v0.2_ficha.md). Los tres mensajes siguientes forman la propuesta de posicionamiento v0.2 y no sustituyen todavía la identidad vigente.
 
-Propietarios de viviendas en Euskadi que desean aprovechar mejor su energía y necesitan una instalación bien ejecutada, explicaciones claras y un interlocutor que acompañe el proceso.
+### Público
 
-Como hipótesis de comunicación, atender especialmente estas necesidades:
+Propietarios de viviendas en Euskadi como público principal; comunidades y empresas como segmentos secundarios. No se fijan perfiles de edad, renta ni nuevos servicios sin datos.
 
-- Comprender qué solución encaja con su vivienda y su consumo.
-- Disponer de almacenamiento y conocer sus posibilidades reales.
-- Entender qué puede funcionar durante un apagón y bajo qué condiciones.
-- Evitar desorientación con documentación, trámites y subvenciones.
-- Tomar una decisión con información suficiente, sin presión comercial.
+### Mensaje principal
 
-No se han definido todavía perfiles por edad, renta, tipología de vivienda o consumo. No inventarlos como si procedieran de una investigación de clientes.
+> Fotovoltaica y almacenamiento en Euskadi, con una instalación cuidada y acompañamiento de principio a fin.
 
-### Posicionamiento preferido
+### Argumento técnico
 
-> **Fotovoltaica y almacenamiento en Euskadi, con una instalación cuidada y acompañamiento de principio a fin.**
+> Diseñamos tu instalación según tu consumo y tus necesidades de almacenamiento y respaldo. Optimizamos las subvenciones disponibles para tu proyecto.
 
-Mantener esta formulación como referencia literal para la siguiente ronda. No sustituirla por «bien pensada y bien acompañada» ni por otras alternativas sin volver a discutirlo.
+### Beneficio para el cliente
 
-### Propuesta de valor desarrollada
+> Más autonomía energética para tu hogar. Nosotros nos ocupamos de la burocracia para que disfrutes de tranquilidad durante todo el proceso.
 
-**Propuesta para validar:**
-
-> Foralum Solar combina fotovoltaica, almacenamiento y respaldo energético con una ejecución cuidada y un acompañamiento cercano durante el proceso técnico y documental.
-
-La frase desarrollada explica el posicionamiento; no reemplaza su versión preferida ni se incorpora automáticamente a la web.
-
-### Beneficio principal
-
-**Tranquilidad y mayor autonomía energética.**
-
-La tranquilidad se expresa como claridad, cuidado y acompañamiento, no como ausencia garantizada de incidencias. La autonomía es relativa a la solución, los consumos y las condiciones de funcionamiento; no significa desconexión total de la red ni energía ilimitada.
+**Lectura comercial:** calidad mediante diseño y ejecución cuidados; rentabilidad mediante aprovechamiento energético y estudio de ayudas; tranquilidad mediante acompañamiento y gestión administrativa. Son argumentos a demostrar, no garantías de ahorro, concesión o resultados universales.
 
 ### Los cuatro pilares
 
 | Pilar | Qué queremos transmitir | Evidencia que conviene preparar |
 |---|---|---|
-| Rigor técnico | La solución se estudia como un sistema, no como una suma de equipos. | Criterios de diseño, dimensionado y selección; explicación de una instalación real. |
-| Instalación cuidada | Atención al montaje, cableado, protecciones, pruebas y acabados. | Fotografías detalladas, lista de comprobaciones y fichas de proyecto. |
-| Almacenamiento y respaldo | Mejor aprovechamiento de la energía y respuesta ante cortes, con límites claros. | Configuración, capacidad útil, potencia de respaldo, circuitos y procedimiento del conmutador. |
-| Acompañamiento integral | Orientación y gestión técnica/documental durante el alcance contratado. | Mapa del proceso, responsables, documentación y seguimiento hasta el cierre de los trámites. |
+| Rigor técnico | Diseño según consumo, almacenamiento y respaldo. | Criterios de dimensionado y selección; explicación de un caso real. |
+| Instalación cuidada | Atención al montaje, cableado, protecciones, pruebas y acabados. | Fotografías y lista de comprobaciones. |
+| Almacenamiento y respaldo | Mejor aprovechamiento y autonomía, con límites claros. | Capacidad útil, potencia, circuitos y procedimiento del conmutador manual. |
+| Acompañamiento integral | Gestión administrativa y optimización de subvenciones como diferenciador explícito, desde la solicitud hasta los trámites de cobro dentro del servicio contratado. | Alcance, seguimiento del expediente, documentación y cierre de gestiones. |
 
-Son pilares de posicionamiento, no certificaciones ni afirmaciones de superioridad frente a todos los competidores.
+**Límites:** optimizar subvenciones significa estudiar las posibilidades aplicables al proyecto y tramitar adecuadamente; no garantizar concesión, importe ni fecha de pago. Mayor autonomía no significa independencia total ni suministro ilimitado. El alcance de «principio a fin» se delimita en el apartado 5 y sigue pendiente de aprobación.
 
 ## 3. Arquitectura de marca y evolución de servicios
 
@@ -129,7 +117,7 @@ No se propone retirar ahora su protagonismo en la web: se distingue su función 
 
 1. **Qué hacemos y dónde:** fotovoltaica y almacenamiento en Euskadi.
 2. **Cómo trabajamos:** instalación cuidada y acompañamiento de principio a fin.
-3. **Qué obtiene el cliente:** tranquilidad y mayor autonomía, dentro de las posibilidades reales del sistema.
+3. **Qué obtiene el cliente:** mayor autonomía y tranquilidad, con gestión de la burocracia y estudio de las subvenciones disponibles, sin garantías de concesión.
 4. **Cómo lo demostramos:** proyectos, detalles técnicos, proceso y documentación.
 5. **Qué campaña está activa:** subvenciones o iniciativas concretas, con sus condiciones.
 
@@ -154,7 +142,8 @@ El descriptor puede acompañar una presentación o una introducción comercial. 
 | Potencia de paneles | `kWp` cuando se expresa la potencia pico fotovoltaica. |
 | Capacidad de batería | `kWh`; no intercambiar con `kW`. |
 | Programa de ayudas | Denominación general de la convocatoria. |
-| Solicitud del cliente | Preferir **«tu subvención Eguzki Hotz»**, sin presentar su aprobación como segura. |
+| Antes de resolución favorable | Preferir **«tu solicitud de ayuda Eguzki Hotz»**. No presentar la subvención como concedida. |
+| Después de resolución favorable | Puede hablarse de «tu subvención Eguzki Hotz concedida», diferenciando concesión y cobro. |
 | Cobro | «Gestión de los trámites para el cobro», no promesa de abono en una fecha no confirmada. |
 
 ### Ejemplos para validar
@@ -173,7 +162,17 @@ El descriptor puede acompañar una presentación o una introducción comercial. 
 
 > **Cuidar la solución técnica y acompañar al cliente con claridad durante el proceso contratado.**
 
-Es una orientación de servicio que debe poder demostrarse. Antes de utilizar «de principio a fin» como promesa pública general, delimitar qué incluye cada servicio, su cierre y la atención posterior.
+### Alcance propuesto de «principio a fin» — pendiente de confirmar
+
+| Etapa | Acompañamiento propuesto y límite |
+|---|---|
+| Solicitud | Estudiar ayudas aplicables, preparar y presentar la solicitud con documentación y autorización del cliente; seguimiento del expediente según alcance contratado. Sin garantía de concesión o importe. |
+| Instalación | Diseño, planificación, montaje, pruebas y explicación de funcionamiento. Fechas y alcance se concretan en cada proyecto. |
+| Legalización y excedentes | Gestionar documentación y trámites correspondientes; plazos y actuaciones de terceros no se controlan íntegramente desde Foralum. |
+| Cobro de ayudas | Gestionar documentación, justificación y seguimiento necesarios para el cobro, cuando proceda y dentro del servicio acordado. El cliente aporta documentación y atiende sus obligaciones. No se garantiza una fecha de abono. |
+| Posventa | Etapa diferenciada: atención, garantías y mantenimiento deberán tener alcance y plazos propios. No se incluye por defecto atención indefinida ni mantenimiento ilimitado. |
+
+El cierre documental se define por expediente en el presupuesto o acuerdo: gestiones realizadas, estado, resolución y siguientes pasos si quedan pendientes de terceros. No equivale a garantizar un resultado favorable. Esta tabla es propuesta de alcance, no condiciones contractuales ya aprobadas.
 
 ### Condiciones: documento y comunicación independientes
 
@@ -389,7 +388,7 @@ Actualizar conjuntamente manual, activos y aplicaciones afectadas solo después 
 
 ### Ronda 1 — Posicionamiento e identidad verbal
 
-Revisar este documento, confirmar público, cuatro pilares, descriptor preferido, beneficio y límites del acompañamiento. Delimitar servicios y condiciones comerciales en documentación independiente.
+Aprobar los tres mensajes y el alcance mediante la ficha ejecutiva, utilizando este documento solo como apoyo. Mantener las condiciones comerciales en documentación independiente.
 
 **Salida:** ficha estratégica y reglas verbales aprobadas, o nueva revisión con cambios explícitos.
 
@@ -408,7 +407,7 @@ Con dirección elegida y nuevo permiso, desarrollar variantes de logo, reglas de
 ## 14. Decisiones que quedan abiertas
 
 - [ ] Aprobar o ajustar el público principal y el papel de comunidades/empresas.
-- [ ] Cerrar el posicionamiento preferido como descriptor oficial.
+- [ ] Aprobar los tres mensajes literales de la ficha ejecutiva como posicionamiento de fase 1.
 - [ ] Precisar el alcance de «acompañamiento de principio a fin» por servicio y su relación con posventa.
 - [ ] Confirmar la conservación provisional del lema vigente.
 - [ ] Elegir cuánto del lenguaje ilustrado se mantiene en la variante habitual.
@@ -426,6 +425,6 @@ Con dirección elegida y nuevo permiso, desarrollar variantes de logo, reglas de
 
 | Versión | Fecha | Estado | Cambio |
 |---|---|---|---|
-| v0.2 | 11/11/2026 | Propuesta, pendiente de aprobación | Integra posicionamiento preferido, arquitectura, identidad verbal, dirección visual, condiciones separadas y gobernanza. |
+| v0.2, revisión de mensajes | 11/11/2026 | Propuesta, pendiente de aprobación | Recoge los tres mensajes preferidos, refuerza gestión administrativa y subvenciones, delimita el acompañamiento y remite a una ficha ejecutiva. |
 
 **Este documento crea una propuesta separada. No modifica `corporate_identity.md`, la web, los logotipos, las tipografías ni las condiciones de contratación.**

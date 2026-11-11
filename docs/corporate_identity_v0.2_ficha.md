@@ -1,0 +1,50 @@
+# Foralum Solar — Ficha estratégica v0.2
+
+**11/11/2026 · Propuesta de fase 1 · Pendiente de aprobación**  
+Resumen ejecutivo. [Documento de apoyo](corporate_identity_v0.2.md). No sustituye el manual vigente ni autoriza cambios en la web.
+
+## Público y personalidad
+
+**Principal:** propietarios de viviendas en Euskadi. **Secundarios:** comunidades y empresas, sin ampliar automáticamente el catálogo.  
+**Personalidad:** profesional, cercana, rigurosa y clara. Explicamos, demostramos y acompañamos; no presionamos ni prometemos resultados universales.
+
+## Tres mensajes para aprobar
+
+**Mensaje principal**
+
+> Fotovoltaica y almacenamiento en Euskadi, con una instalación cuidada y acompañamiento de principio a fin.
+
+**Argumento técnico**
+
+> Diseñamos tu instalación según tu consumo y tus necesidades de almacenamiento y respaldo. Optimizamos las subvenciones disponibles para tu proyecto.
+
+**Beneficio para el cliente**
+
+> Más autonomía energética para tu hogar. Nosotros nos ocupamos de la burocracia para que disfrutes de tranquilidad durante todo el proceso.
+
+## Diferenciación
+
+Cuatro pilares: **rigor técnico · instalación cuidada · almacenamiento/respaldo · acompañamiento integral**.
+
+Calidad en diseño y ejecución; rentabilidad mediante aprovechamiento energético y estudio de subvenciones; tranquilidad mediante gestión administrativa. Deben demostrarse con proyectos y procesos, sin garantizar ahorros ni concesiones. La autonomía depende de la configuración y los consumos.
+
+## «De principio a fin»: alcance propuesto
+
+| Etapa | Qué comprende / límite |
+|---|---|
+| Solicitud | Estudiar ayudas, preparar y presentar documentación y hacer seguimiento dentro del alcance contratado. El cliente aporta información y autorizaciones. |
+| Instalación | Diseñar, planificar, montar, probar y explicar el funcionamiento. Calendario y alcance acordados por proyecto. |
+| Legalización | Gestionar legalización y compensación de excedentes; los plazos de terceros son independientes. |
+| Cobro | Gestionar documentación, justificación y seguimiento para el abono cuando proceda. Sin garantizar concesión, importe o fecha de pago. |
+| Posventa | Atención, garantías y mantenimiento con alcance y plazos propios por concretar. No implica servicio indefinido o ilimitado. |
+
+El cierre de gestiones se concreta por expediente; no exige ni garantiza resolución favorable. **Alcance pendiente de confirmar**, no condiciones contractuales aprobadas.
+
+## Reglas que conservamos
+
+- Paleta actual y evolución del logo sin perder reconocimiento. No se elige tipografía todavía.
+- Lema actual provisional; Eguzki Hotz es campaña temporal, no identidad permanente.
+- Antes de resolución favorable: **«tu solicitud de ayuda Eguzki Hotz»**. Concesión y cobro son hitos distintos.
+- Optimizar ayudas no garantiza concesión ni importe. Gratuidad, renuncia y comisiones se documentan por servicio, separadas de la promesa de marca.
+
+**Para cerrar fase 1:** aprobar los tres mensajes y confirmar alcance, cierre y límites de posventa. Después, con permiso expreso, comparar dos direcciones de logo y tipografía. Sin modificaciones de identidad ni implementación por ahora.
