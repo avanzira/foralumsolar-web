@@ -22,7 +22,7 @@ Confirmadas por el usuario en esta conversación el 11/11/2026, salvo las direcc
 | Cobertura | Instalaciones en **todo Euskadi** | No anunciar Cuenca como zona de instalación. |
 | Sede | Conservar dirección de empresa en Motilla del Palancar | No confundir domicilio con cobertura comercial. |
 | Delegación | Se conserva Bista-Eder Kalea 10, Eibar | Dirección preexistente; horarios y condiciones de atención no confirmados. |
-| Identidad | Nuevo logo y tema azul claro de los fliers | No reabrir el diseño sin necesidad. |
+| Identidad | Conservar el logo ilustrado actual y el tema azul claro de los fliers, sin rediseño | Decisión confirmada tras comparar A/B; ninguna propuesta ni sus fuentes se adopta. Estilos en el manual corporativo 1.1. |
 | Ayudas | «Ya están disponibles las ayudas Eguzki Hotz» | No denominarla convocatoria 2027. Comprobar vigencia antes de publicar. |
 | Calendario | Instalaciones previstas para **2027** | No equivale a una fecha de inicio garantizada. |
 | Propuesta estándar | **10 kWp de paneles + 48 kWh de baterías** | Sujeta al estudio; no asumir capacidad útil ni subvencionabilidad total. |
@@ -41,7 +41,8 @@ Confirmadas por el usuario en esta conversación el 11/11/2026, salvo las direcc
 ## 2. Completado en la actualización actual
 
 - [x] Nueva portada con Eguzki Hotz, propuesta estándar y flujo comercial aprobado.
-- [x] Tema azul claro y nuevo logo adaptado a la cabecera.
+- [x] Tema azul claro y logo vigente adaptado a la cabecera.
+- [x] Documentar la decisión de conservar el logo actual y los estilos vigentes en [el manual corporativo 1.1](docs/corporate_identity.md); propuestas A/B archivadas como no adoptadas. Sin cambios en CSS, web o imágenes en esta revisión.
 - [x] Cobertura comercial Euskadi; sede conservada.
 - [x] Servicios en Inicio: fotovoltaica/baterías, backup, cargadores VE, ayudas, revisión de expedientes y legalización/excedentes.
 - [x] Noticia de Eguzki Hotz con enlace oficial, fecha y cautelas de elegibilidad.
@@ -62,7 +63,7 @@ Confirmadas por el usuario en esta conversación el 11/11/2026, salvo las direcc
 - [x] Menú móvil, galerías ampliables y página 404 sin redirección automática.
 - [x] Comprobaciones locales de enlaces, anclas, metadatos, JSON-LD sintáctico e imágenes.
 - [x] Pruebas anteriores en Chromium a 390, 768 y 1440 px; menú y galería. Evidencia descrita en `docs/ACTUALIZACION-2027.md`.
-- [x] `npm test` vuelto a ejecutar en esta revisión: correcto.
+- [x] `npm test` correcto en la revisión de mejoras internas; estado posterior a incorporar el visor de borradores documentado en P1-05.
 - [x] Commit de respaldo `58a371d` y actualización `abb51bd`, según el cierre de la implementación anterior; no se han vuelto a consultar con Git en esta revisión documental.
 
 **Límite:** no se ha verificado aquí la versión en producción ni su indexación. Los proyectos actuales son páginas locales con datos básicos, no fichas técnicas completas con producción, garantías o rendimientos medidos.
@@ -151,12 +152,15 @@ No crear automáticamente páginas para comunidades, mantenimiento o segmentos s
 - [x] Evitar que cambios en configuración queden sin reflejar porque la plantilla utiliza valores fijos.
 - [x] Sustituir recuentos fijos por validación dinámica de páginas, sitemap, manifiesto y grupos de instalación.
 - [x] Comprobar títulos y descripciones no vacíos/duplicados, coherencia de contacto/Schema, atributos de imágenes, enlaces/anclas y sintaxis de URLs externas.
+- [ ] Excluir `drafts/` del descubrimiento de páginas públicas en `scripts/check-site.py` y añadir una prueba de regresión: el visor local de marca, marcado `noindex`, no es una página del sitemap. Corregir por separado, sin añadir metadatos públicos al borrador para sortear el fallo.
 - [ ] Completar auditoría de accesibilidad y comprobación de disponibilidad real de enlaces externos; las pruebas actuales son locales y no envían peticiones externas.
 - [x] Preparar incorporación incremental segura de nuevas fotos y recuperación ante conversiones parciales, sin sobrescribir ni perder imágenes.
 - [x] Retirar JS/CSS legado, su configuración `es.site.json` y campos heredados sin uso, tras comprobar referencias.
 - [ ] Revisar material gráfico antiguo sin uso antes de eliminarlo; no se han borrado imágenes preexistentes en esta mejora.
 
 **Aceptación:** misma salida visible para los datos actuales, regeneración reproducible y nuevas páginas/fotos sin romper pruebas por recuentos fijos. No convertir esta tarea en una migración de plataforma.
+
+**Comprobación al documentar la identidad 1.1 — 11/11/2026:** las 17 pruebas unitarias pasan y la validación de las siete páginas públicas pasa sobre una copia temporal sin borradores. `npm test` desde la raíz falla porque incluye `drafts/brand_evolution/index.html` como página pública y exige una descripción. Se ha comprobado que el visor anterior ya carecía de descripción y canónica; no es una regresión del cambio documental. El comprobador y la web no se modifican en esta revisión.
 
 ## 5. P2 — Medición y crecimiento editorial
 

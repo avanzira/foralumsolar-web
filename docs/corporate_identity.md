@@ -1,10 +1,25 @@
 # Foralum Solar — Identidad corporativa
 
-**Versión:** 1.0 · **Fecha:** 11/11/2026  
+**Versión:** 1.1 · **Fecha:** 11/11/2026
+
+**Estado:** VIGENTE · Se conserva el logo actual, sin rediseño.
+
 **Sistema visual:** azul claro (`tema_color_azul_claro`).  
 **Aplicación:** web, documentos, presentaciones, propuestas comerciales, redes y material impreso.
 
 Este documento establece como referencia corporativa la paleta de la web actual y los logos seleccionados por la empresa. Los valores digitales proceden de `assets/css/site.css`; la marca activa está configurada en `assets/config/es.company.json`. Las reglas indicadas como **recomendación** complementan lo existente: no son especificaciones previas del diseñador original.
+
+### Decisión confirmada — 11/11/2026
+
+> «Me gusta más el logo actual, vamos a dejarlo como está».
+
+- **Se mantiene la identidad ilustrada actual:** sol, panel, inversor, batería, nombre y lema, sin simplificar, redibujar, recolorear ni sustituir su lettering.
+- Se conservan la tarjeta de referencia aportada y el recorte WebP ya utilizado en la cabecera. Son aplicaciones de la misma identidad, no dos direcciones de marca.
+- La paleta azul claro y la tipografía de sistema de la web se mantienen. No se adopta Manrope ni IBM Plex Sans.
+- Las propuestas A y B quedan como **estudios no adoptados**, únicamente en [el archivo comparativo](../drafts/brand_evolution/comparison.md). Sus SVG, fuentes y maquetas no son activos corporativos vigentes.
+- Esta decisión cierra la elección del logo; **no aprueba automáticamente** el posicionamiento, las garantías o las condiciones comerciales de la [propuesta estratégica v0.2](corporate_identity_v0.2.md).
+
+Esta revisión documenta y concreta los estilos existentes. **No modifica los archivos del logo, el CSS ni la web.**
 
 ## 1. Marca y dirección visual
 
@@ -116,7 +131,7 @@ Las rutas de esta tabla son relativas a la raíz del repositorio. Las dimensione
 | `assets/img/brand/foralumSolar.png` | PNG RGBA · **360 × 213 px** | Histórico. No utilizar en nuevas piezas del sistema azul claro. |
 | `assets/img/brand/foralumSolar.webp` | WebP RGBA · **300 × 300 px** | Histórico. No utilizar en nuevas piezas del sistema azul claro. |
 
-Los otros PNG de `assets/img/fliers/`, con nombres de exportación o hash, se conservan como material aportado. No considerarlos variantes oficiales del logo por el mero hecho de estar en esa carpeta.
+Los demás archivos que puedan existir en `assets/img/fliers/`, con nombres de exportación o hash, son material aportado, no variantes oficiales del logo por el mero hecho de estar en esa carpeta. Tampoco lo son los recursos de `drafts/brand_evolution/`.
 
 ### Vista del logo activo
 
@@ -127,10 +142,11 @@ Los otros PNG de `assets/img/fliers/`, con nombres de exportación o hash, se co
 ### Selección por soporte
 
 - **Web:** `foralum-azul.webp`, manteniendo su proporción.
+- **Tarjeta de contacto:** `logo_tema_color_azul_claro.png` completo, con proporción **2:1**. No incrustarlo en una cabecera pequeña: el teléfono, el correo y la web deben seguir siendo legibles. Comprobar sus datos antes de reutilizarlo.
 - **Documentos y presentaciones:** usar el logo activo si la aplicación admite WebP; si necesita PNG, exportar una copia desde la referencia sin reconstruir letras ni ilustraciones. No reutilizar la tarjeta completa cuando solo se necesita la marca.
 - **Impresión pequeña:** trabajar desde el original de mayor resolución y comprobar la calidad al tamaño final con la imprenta. La resolución en píxeles no garantiza calidad para cualquier tamaño físico.
 - **Gran formato:** solicitar un original vectorial auténtico o una adaptación aprobada. No ampliar indefinidamente el WebP de cabecera.
-- **Avatar, favicon y espacio cuadrado:** no hay un isotipo independiente aprobado en el repositorio. El favicon actual utiliza el mismo WebP horizontal; una versión específica es trabajo futuro, no una variante ya disponible.
+- **Avatar, favicon y espacio cuadrado:** no hay un isotipo independiente aprobado en el repositorio. El favicon actual utiliza el mismo WebP horizontal. Los símbolos A/B no se adoptan como atajo; cualquier adaptación específica requerirá un encargo y una aprobación expresos.
 
 ## 6. Reglas de uso del logo
 
@@ -149,7 +165,7 @@ Los otros PNG de `assets/img/fliers/`, con nombres de exportación o hash, se co
 - Eliminar el lema o separar los componentes sin una variante expresamente aprobada.
 - Añadir sombras, contornos, filtros o degradados encima del logo.
 - Presentar el rectángulo claro incrustado sobre un fondo oscuro como si fuera una versión negativa.
-- Usar los archivos históricos en paralelo con el nuevo logo en una misma campaña.
+- Usar los archivos históricos o las propuestas A/B en paralelo con el logo vigente en una misma campaña.
 
 ### Área de protección y tamaño
 
@@ -169,7 +185,7 @@ Ejemplo de inserción sin deformación:
 />
 ```
 
-No se dispone de archivos maestros SVG, PDF vectorial, EPS o AI ni de una versión negativa, monocroma o transparente nueva aprobada. No etiquetar una conversión automática o vectorización como «original».
+No se dispone de un maestro vectorial auténtico del **logo actual** ni de versiones negativa, monocroma o transparente aprobadas de esa identidad. Los SVG de los estudios A/B son dibujos alternativos no adoptados, no maestros del logo vigente. No etiquetar una conversión automática o vectorización como «original».
 
 ## 7. Tipografía
 
@@ -187,13 +203,18 @@ La fuente concreta depende del sistema operativo. **No es una familia comercial 
 |---|---|
 | Texto general | Interlineado `1.65`, color azul tinta. |
 | H1 principal | Peso `800`; tamaño fluido `clamp(2.5rem, 4.2vw, 4.3rem)`; interlineado `1.12`. En móvil estrecho, la portada aplica `2.55rem`. |
+| H1 de proyectos | Tamaño fluido `clamp(2.5rem, 5vw, 4.5rem)`; conserva el peso e interlineado del H1. |
 | H2 | Tamaño fluido `clamp(2rem, 3.2vw, 3rem)`; interlineado `1.12`. |
+| H3 general | Tamaño `1.3rem`; interlineado `1.12`. Algunos componentes tienen ajustes locales. |
 | Títulos H1/H2/H3 | Espaciado de letras `-0.035em`. |
+| Entradilla (`.lead`) | Tamaño `1.15rem`, interlineado `1.65`, gris azulado. |
 | Antetítulos | Mayúsculas, peso `800`, tamaño habitual `.75rem`, espaciado `.13em`, azul profundo. |
 | Botones | Peso `750`, tamaño `.9rem`. El renderizado puede aproximar pesos si la fuente del sistema no los ofrece. |
-| Texto secundario | Gris azulado; no reducir contraste mediante opacidad arbitraria. |
+| Nota secundaria (`.muted`) | Tamaño `.84rem`, gris azulado; no reducir contraste mediante opacidad arbitraria. |
 
 **Recomendación para documentos:** Segoe UI si está disponible, con una sans serif legible de sustitución si no lo está. Comprobar saltos de línea y exportación a PDF. La tipografía original del logotipo y la manuscrita del flier no están identificadas: no atribuirles un nombre sin el archivo fuente o confirmación del diseñador.
+
+**Fuentes de las propuestas:** Manrope e IBM Plex Sans permanecen exclusivamente en el estudio A/B, con sus licencias. No son tipografías corporativas aprobadas ni se cargan en la web. Mantener el lettering como imagen; no reconstruirlo con la fuente de los textos.
 
 ## 8. Componentes y estilo gráfico
 
@@ -205,6 +226,29 @@ La fuente concreta depende del sistema operativo. **No es una familia comercial 
 - **Iconografía:** simple, consistente y reconocible. No mezclar varios estilos de iconos en una misma pieza.
 - **Fotografía destacada:** imagen real de una instalación; los recortes asimétricos de la web son un recurso de maquetación, no una modificación de la foto original.
 - **Movimiento:** sutil y prescindible; respetar la preferencia de reducción de movimiento del usuario.
+
+### Medidas vigentes de interfaz
+
+Estas medidas describen `assets/css/site.css`, no una escala nueva ni reglas universales para impresión.
+
+| Elemento | Estilo actual |
+|---|---|
+| Contenedor | Ancho `min(1200px, calc(100% - 64px))`, centrado; hasta `900px` de viewport, `calc(100% - 40px)`. |
+| Cabecera | Fija al desplazarse (`sticky`), fondo `#FFFFFFED`, borde inferior de 1 px y desenfoque de 12 px. Bloque interior con altura mínima de 100 px; hasta `900px`, 82 px y posibilidad de varias filas. |
+| Logo en cabecera | Ancho 255 px; hasta `1050px`, 210 px. Altura automática, sin filtros ni cambios de archivo. |
+| Sección general | Relleno vertical 90 px; hasta `900px`, 60 px; hasta `560px`, 50 px. Portada y otros bloques tienen medidas específicas. |
+| Retículas de servicios y proyectos | 3 columnas; hasta `900px`, 2; hasta `560px`, 1. Separación de 24 px. |
+| Tarjeta de servicio | Borde de 1 px `--line`, radio `--radius` (18 px), relleno de 30 px; hasta `560px`, 25 px. |
+| Tarjeta de proyecto | Radio de 18 px, borde de 1 px; foto de 220 px de alto con `object-fit: cover`; cuerpo con relleno de 26 px. |
+| Galería | 3 columnas; hasta `900px`, 2. Separación de 18 px, reducida a 10 px hasta `560px`; fotos de 290 px de alto, reducidas a 190 px en ese último tramo. No pasa a una sola columna en móvil. |
+| Campos de formulario | Fondo blanco, texto azul tinta, borde de 1 px `#99B1C2`, radio de 6 px, relleno `10px 12px`. |
+| Foco de teclado | `outline: 3px solid #A96D00`, separado 5 px del elemento. No sustituirlo por el amarillo decorativo. |
+| Sombra de la etiqueta sobre foto | `0 15px 45px #12324C20`; no aplicarla automáticamente a todas las tarjetas. |
+| Movimiento reducido | Desplazamiento no animado y transiciones desactivadas con `prefers-reduced-motion: reduce`. |
+
+### Aplicación fuera de la web
+
+Como **recomendación de maquetación**: fondo blanco o azul claro, texto azul tinta, títulos claros, una acción principal azul y acentos amarillos puntuales. Reutilizar el logo vigente sobre una superficie clara y comprobar la lectura al tamaño final. No copiar medidas CSS en píxeles como si fueran medidas de imprenta ni adoptar las plantillas A/B; las piezas nuevas deben revisarse por separado.
 
 Los iconos de WhatsApp o de fabricantes pertenecen a sus identidades respectivas. Sus colores no se incorporan por ello a la paleta Foralum. No presentar marcas de equipos como una certificación, asociación o garantía no confirmada.
 
@@ -226,7 +270,7 @@ Este tratamiento es una regla de campaña, no una nueva marca corporativa: no ap
 
 La identidad visual es duradera. Una ayuda, un precio, una capacidad, una fecha como 2027 o una condición comercial son **contenido de campaña**, no parte permanente del logo ni de la paleta. Validar esos datos por separado antes de reutilizar un flier antiguo. Climatización sigue fuera del alcance comercial aprobado de la web aunque aparezca en el flier de referencia.
 
-## 10. Impresión y entregables pendientes
+## 10. Impresión y necesidades técnicas futuras
 
 La referencia disponible es **digital RGB**. No hay equivalencias CMYK, Pantone, RAL ni perfiles de impresión aprobados en el repositorio.
 
@@ -234,11 +278,11 @@ La referencia disponible es **digital RGB**. No hay equivalencias CMYK, Pantone,
 - Acordar con la imprenta soporte, perfil de color, tintas y pruebas; aprobar una muestra antes de tiradas relevantes.
 - Conservar los archivos fuente RGB y entregar las adaptaciones de imprenta claramente identificadas por soporte y versión.
 
-Pendientes para ampliar el sistema, **sin generarlos ni aprobarlos implícitamente en esta documentación**:
+No hay un rediseño pendiente de ejecución. Las siguientes son necesidades técnicas **solo si un soporte las requiere**; no autorizan a cambiar el logo actual ni a generar variantes automáticamente:
 
-- [ ] Maestro vectorial auténtico o rediseño/vectorización aprobados.
-- [ ] Variante compacta/isotipo para favicon y avatar.
-- [ ] Variantes transparente, negativa y monocroma.
+- [ ] Obtener el maestro vectorial auténtico del logo actual, si existe; cualquier reconstrucción necesitaría aprobación específica y comparación con la referencia.
+- [ ] Valorar una adaptación para formatos pequeños únicamente si se encarga; no reutilizar los símbolos de A/B.
+- [ ] Valorar transparencia, negativo o una tinta únicamente si el soporte lo exige, preservando la identidad y con aprobación previa.
 - [ ] Área de protección y tamaños mínimos definitivos por soporte.
 - [ ] Equivalencias de impresión y prueba de color aprobadas.
 - [ ] Identificación de tipografías originales del material gráfico, si se quiere reproducirlo fuera del archivo raster.
@@ -269,6 +313,14 @@ El blanco y los auxiliares actualmente no tienen variables propias en la hoja de
 3. Si se cambia la identidad, actualizar conjuntamente documento, tokens, configuración, activos y ejemplos; registrar fecha y versión.
 4. Mantener los originales aportados separados de sus derivados optimizados. No sobrescribir el único maestro disponible para obtener una variante.
 5. No incluir datos de contacto en el logo de navegación: mantenerlos como texto/enlaces actualizables, usando la configuración de la empresa.
+6. El estudio A/B se conserva como histórico no adoptado. No convertir sus fuentes, símbolos o maquetas en recursos vigentes sin una decisión nueva y expresa.
+
+### Registro de versiones
+
+| Versión | Fecha | Cambio |
+|---|---|---|
+| 1.0 | 11/11/2026 | Inventario inicial de colores, activos y reglas de la identidad azul claro. |
+| 1.1 | 11/11/2026 | Decisión de conservar el logo actual; estudios A/B no adoptados; tipografía vigente y estilos de componentes, maquetación y adaptación documentados. Sin cambios en web ni imágenes. |
 
 ### Lista de comprobación de una pieza nueva
 

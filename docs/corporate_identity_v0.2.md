@@ -3,7 +3,9 @@
 **Versión de propuesta:** v0.2  
 **Fecha:** 11/11/2026  
 **Estado:** BORRADOR PARA REVISIÓN — NO APROBADO PARA IMPLANTACIÓN  
-**Relación con el manual vigente:** documento de trabajo paralelo. No sustituye ni modifica la versión 1.0 de [corporate_identity.md](corporate_identity.md).
+**Relación con el manual vigente:** documento estratégico de trabajo paralelo. No sustituye el [manual vigente 1.1](corporate_identity.md).
+
+**Decisión visual confirmada — 11/11/2026:** se conserva el logo actual sin cambios. Las propuestas A/B no se adoptan; la paleta y la tipografía de la web se mantienen. Esta decisión no aprueba por sí sola el resto del posicionamiento ni las condiciones comerciales de este borrador.
 
 > Evolucionar Foralum Solar sin perder su identidad: conservar el reconocimiento visual y construir una marca más clara, adaptable y coherente con su forma de trabajar.
 
@@ -15,9 +17,10 @@
 
 Esta propuesta reúne las hipótesis de trabajo de la conversación, el posicionamiento preferido por el usuario y la revisión documental aportada. No constituye una autorización para rediseñar logotipos, elegir fuentes, modificar la web, cambiar condiciones comerciales o publicar nuevas promesas.
 
-Se distinguen cuatro estados:
+Se distinguen cinco estados:
 
 - **Vigente:** referencia existente en el manual o en los activos actuales.
+- **Confirmado:** decisión expresa del usuario; no extiende la aprobación al resto del borrador.
 - **Preferido:** formulación expresamente elegida para seguir trabajando, pendiente del cierre del documento.
 - **Propuesto:** dirección de trabajo todavía no aprobada.
 - **Pendiente:** información, prueba o decisión necesaria antes de fijar una especificación.
@@ -30,12 +33,13 @@ Se distinguen cuatro estados:
 | Diferenciación | Rigor técnico, almacenamiento y respaldo, con gestión administrativa y optimización de subvenciones explícitas. | Propuesta para cierre de fase 1. |
 | Beneficio | Tranquilidad y mayor autonomía energética. | Hipótesis; sin prometer independencia total. |
 | Posicionamiento | Mensaje principal, argumento técnico y beneficio literales del apartado 2. | Propuesta preferida; pendiente de aprobación de fase 1. |
-| Logo | Simplificado para uso habitual; ilustrado para soportes amplios. | Propuesto; sin variantes nuevas aprobadas. |
-| Colores | Mantener la paleta actual. | Dirección propuesta basada en la identidad vigente. |
-| Lema | Conservar provisionalmente «Energía para un futuro mejor». | Propuesto; el lema existe en el logo actual. |
+| Logo | Conservar el logo ilustrado actual y su recorte web existente, sin rediseño. | Confirmado el 11/11/2026; propuestas A/B no adoptadas. |
+| Colores | Mantener la paleta actual. | Vigente; sin modificaciones en esta revisión. |
+| Tipografía | Mantener la familia de sistema actual en web; no sustituir el lettering del logo. | Vigente; Manrope e IBM Plex Sans no adoptadas. |
+| Lema | Conservar «Energía para un futuro mejor» dentro del logo actual. | Incluido en la conservación del logo; no se aprueba un lema alternativo. |
 | Eguzki Hotz | Campaña temporal, separada de la identidad permanente. | Hipótesis de arquitectura de marca. |
 
-La numeración **v0.2 identifica este borrador**, no una revisión regresiva del manual 1.0 ni un cambio de su vigencia.
+La numeración **v0.2 identifica este borrador estratégico**, no una revisión regresiva del manual vigente ni un cambio de su vigencia.
 
 ## 2. Ficha de posicionamiento
 
@@ -126,7 +130,7 @@ No poner una cifra de ahorro no demostrada o una convocatoria temporal como úni
 ### Lema y descriptor: funciones distintas
 
 - **Nombre:** Foralum Solar.
-- **Lema vigente que se propone conservar provisionalmente:** «Energía para un futuro mejor».
+- **Lema vigente conservado dentro del logo actual:** «Energía para un futuro mejor».
 - **Descriptor de posicionamiento preferido:** «Fotovoltaica y almacenamiento en Euskadi, con una instalación cuidada y acompañamiento de principio a fin».
 
 El descriptor puede acompañar una presentación o una introducción comercial. Por su longitud, no tiene que incrustarse en todas las versiones del logotipo. No se aprueba en esta fase un lema nuevo.
@@ -205,47 +209,25 @@ Los siguientes puntos recogen lo explicado por la empresa en la conversación. *
 
 No mezclar «solicitud gratuita» con «instalación gratuita». No presentar el acompañamiento como garantía de concesión o cobro. No trasladar condiciones de una campaña a toda la actividad de la empresa.
 
-## 6. Sistema de logotipos propuesto
+## 6. Logo vigente — decisión cerrada
 
-### Dirección creativa
+**Se conserva el logo actual, sin simplificar ni rediseñar.** La empresa prefiere la identidad ilustrada existente a las dos alternativas estudiadas. Se mantienen sol, panel, inversor, batería, lettering, colores y lema; no se separan elementos para crear otro símbolo.
 
-**Evolución reconocible, no ruptura.** Mantener nombre, vínculo solar y paleta. Explorar un sistema más sencillo para el uso cotidiano, conservando la versión ilustrada para soportes donde sus detalles se puedan apreciar.
-
-**Hipótesis gráfica para comparar:** sol + panel como vínculo con la identidad actual. La presencia de inversor y batería podría mantenerse en la versión ilustrada y en recursos comerciales. Esta hipótesis no aprueba todavía el dibujo ni autoriza a separar elementos del archivo actual.
-
-### Variantes que se propone desarrollar
-
-| Variante propuesta | Uso | Estado |
-|---|---|---|
-| Principal ilustrada | Portadas, campañas y soportes amplios. | Existe una referencia raster; revisar su adaptación al sistema final. |
-| Horizontal simplificada | Web, presupuestos, documentos y firma de correo. | Pendiente de diseño y aprobación. |
-| Símbolo compacto | Avatar, favicon y formatos pequeños. | Pendiente de diseño y aprobación. |
-| Negativa | Fondos oscuros y aplicaciones compatibles. | Pendiente; no se obtiene aplicando un filtro al raster. |
-| Monocroma | Bordado, vinilo y reproducción a una tinta. | Pendiente de adaptación y prueba. |
-
-La transparencia es una característica del archivo de exportación, no necesariamente una variante de composición. Preparar fondos transparentes cuando sean necesarios, sin confundir eliminación de fondo con rediseño.
-
-### Criterios para elegir una dirección
-
-- Reconocible junto a la identidad actual.
-- Legible en pequeño y sin depender del lema para identificar la empresa.
-- Adecuada para representar una solución energética, sin necesitar añadir otro aparato al logo con cada servicio nuevo.
-- Reproducible en una tinta, bordado y vinilo.
-- Equilibrada con y sin descriptor externo.
-- Evaluada en cabecera web, presupuesto y avatar antes de decidir.
-
-### Referencias disponibles, no archivos maestros nuevos
-
-| Archivo actual, relativo a la raíz | Función |
+| Recurso vigente, relativo a la raíz | Función |
 |---|---|
-| `assets/img/brand/foralum-azul.webp` | Logo activo de web; derivado raster, no transparente. |
-| `assets/img/fliers/logo_tema_color_azul_claro.png` | Referencia seleccionada de marca y tarjeta de contacto. |
+| `assets/img/brand/foralum-azul.webp` | Recorte existente para cabecera web; 1000 × 296 px, fondo claro no transparente. |
+| `assets/img/fliers/logo_tema_color_azul_claro.png` | Referencia ilustrada actual y tarjeta de contacto; 1774 × 887 px. Se conserva tal como está. |
 | `assets/img/fliers/flier_tema_color_azul_claro.png` | Referencia de dirección visual, no catálogo automáticamente aprobado de servicios. |
-| `assets/img/brand/foralumSolar.png` y `foralumSolar.webp` | Material histórico; no recuperarlo como variante nueva sin decisión expresa. |
 
-![Referencia actual de Foralum Solar; no es una propuesta de logo nuevo](../assets/img/brand/foralum-azul.webp)
+![Logo actual conservado, sin rediseño](../assets/img/brand/foralum-azul.webp)
 
-No se generan activos con este documento. Si no existe un maestro vectorial auténtico, cualquier reconstrucción deberá identificarse como tal y aprobarse. No llamar «original» a una vectorización automática.
+### Estudio A/B — no adoptado
+
+Se compararon A («Continuidad solar», Manrope) y B («Geometría energética», IBM Plex Sans). La decisión posterior es **no adoptar ninguna de las dos**. El [estudio comparativo](../drafts/brand_evolution/comparison.md), sus símbolos, variantes y aplicaciones quedan como histórico, no como un paquete listo para implantar ni como variantes del logo actual.
+
+La propuesta anterior de una versión simplificada habitual y una ilustrada para campañas queda **sustituida por esta decisión**. No hay una siguiente fase de rediseño autorizada ni pendiente por defecto.
+
+Las reglas de uso, proporciones, protección recomendada, tamaños actuales y limitaciones de reproducción se documentan en el [manual vigente 1.1](corporate_identity.md). Obtener un maestro auténtico o resolver una necesidad técnica de impresión no autoriza a redibujar o cambiar la identidad por cuenta propia.
 
 ## 7. Color corporativo
 
@@ -264,7 +246,7 @@ Se propone conservar los valores de la identidad actual, sin crear nuevos colore
 | Gris azulado | `#526777` | `82, 103, 119` | Texto secundario. |
 | Línea azul grisácea | `#D5E5EF` | `213, 229, 239` | Bordes y separadores decorativos. |
 
-Los auxiliares, degradados y transparencias actuales siguen documentados en [el manual 1.0](corporate_identity.md). Los verdes y tonos de la ilustración no se convierten por ello en nuevos colores de interfaz.
+Los auxiliares, degradados, transparencias y estilos actuales están documentados en [el manual vigente 1.1](corporate_identity.md). Los verdes y tonos de la ilustración no se convierten por ello en nuevos colores de interfaz.
 
 ### Criterios de aplicación propuestos
 
@@ -278,26 +260,15 @@ Las relaciones de contraste documentadas para colores planos no certifican compo
 
 Para impresión, las equivalencias CMYK/Pantone y perfiles quedan pendientes de pruebas y acuerdo con el proveedor. No deducir una equivalencia oficial a partir de una conversión matemática.
 
-## 8. Tipografía propuesta como criterio, no como familia ya elegida
+## 8. Tipografía vigente — sin cambio de familia
 
-**Vigente en web:** `system-ui, -apple-system, 'Segoe UI', sans-serif`.
+**Web:** `system-ui, -apple-system, 'Segoe UI', sans-serif`, sin descarga de fuentes externas. La apariencia concreta depende del sistema operativo; la jerarquía y las medidas actuales se documentan en el manual vigente.
 
-**Propuesta de evolución:** evaluar una familia principal sans serif para textos, titulares y documentos, con una jerarquía clara y pocas variantes. No elegir una fuente exclusivamente por su apariencia en un titular.
+**Logo:** lettering conservado dentro de la imagen, sin reconstruirlo con otra fuente. No está identificada su familia original.
 
-### Criterios de selección
+Manrope e IBM Plex Sans se evaluaron únicamente en el estudio A/B y **no se adoptan como tipografías corporativas**. Sus archivos y licencias permanecen en la carpeta de borradores, sin cargarlos en la web ni instalarlos en el sistema.
 
-- Legibilidad en texto continuo, tablas, presupuestos y pantallas pequeñas.
-- Buena distinción entre números y letras; lectura cómoda de unidades técnicas.
-- Caracteres necesarios para castellano y euskera.
-- Pesos suficientes para la jerarquía, sin depender de numerosos archivos.
-- Licencia y permisos adecuados para web, documentos, impresión e incrustación.
-- Facilidad de uso en las herramientas de la empresa y sustitución controlada cuando no esté instalada.
-
-### Prueba necesaria antes de decidir
-
-Comparar dos alternativas en la misma cabecera web, una página de presupuesto y una ficha técnica. Evaluar saltos de línea, cifras, densidad, exportación a PDF y semejanza con la personalidad buscada.
-
-No se identifica aquí la fuente original del lettering ni se autoriza a reconstruir el logo con otra tipografía.
+Cualquier selección tipográfica futura necesitaría una decisión independiente, pruebas en textos, tablas, cifras y documentos, y revisión de licencias. No es un trabajo pendiente autorizado por este borrador.
 
 ## 9. Lenguaje gráfico y fotografía
 
@@ -406,40 +377,42 @@ Aprobar los tres mensajes y el alcance mediante la ficha ejecutiva, utilizando e
 
 **Salida:** ficha estratégica y reglas verbales aprobadas, o nueva revisión con cambios explícitos.
 
-### Ronda 2 — Comparación visual
+### Ronda 2 — Comparación visual realizada y cerrada
 
-Con la ronda 1 cerrada, y solo con autorización, preparar **dos direcciones visuales** sobre las mismas aplicaciones: cabecera web, presupuesto y avatar. Mantener paleta; comparar nivel de simplificación, tipografía y reconocimiento.
+Se prepararon dos direcciones con autorización específica, conservadas en `drafts/brand_evolution/`. Tras revisarlas, la empresa ha decidido **mantener el logo actual**. A y B no se adoptan; tampoco sus fuentes ni sus plantillas. Esta decisión visual no cierra automáticamente la ronda estratégica 1.
 
-**Salida:** una dirección elegida y correcciones concretas. No implantar simultáneamente ambas alternativas.
+**Salida:** elección del logo actual y actualización del manual vigente con sus estilos de uso.
 
-### Ronda 3 — Sistema y entregables
+### Ronda 3 — Aplicaciones futuras, solo por encargo
 
-Con dirección elegida y nuevo permiso, desarrollar variantes de logo, reglas de tamaño y protección, exportaciones y primeras plantillas. Definir maestros y pruebas por soporte.
+No desarrollar otro sistema de logos por defecto. Si se autorizan nuevas plantillas o adaptaciones técnicas, utilizar la identidad vigente, acotar las piezas y revisar los soportes sin sustituir el logo. La implantación en web u otros materiales requiere su propio alcance y autorización.
 
-**Salida:** paquete aprobado y manual normalizado. La implantación en web y otros materiales tendrá su propio alcance y autorización.
+**Salida eventual:** aplicaciones aprobadas de la identidad actual, no un rediseño implícito.
 
-## 14. Decisiones que quedan abiertas
+## 14. Decisiones confirmadas y asuntos abiertos
 
 - [ ] Aprobar o ajustar el público principal y el papel de comunidades/empresas.
 - [ ] Aprobar los tres mensajes literales de la ficha ejecutiva como posicionamiento de fase 1.
 - [x] Confirmar con la empresa la referencia del rendimiento: al menos el 85 % de la potencia nominal inicial a los 25 años.
 - [ ] Cerrar condiciones, certificados aplicables y procedimiento de posventa a partir de los plazos comunicados.
-- [ ] Confirmar la conservación provisional del lema vigente.
-- [ ] Elegir cuánto del lenguaje ilustrado se mantiene en la variante habitual.
-- [ ] Autorizar, si procede, la exploración gráfica sol + panel u otra alternativa.
+- [x] Conservar el logo actual, con su ilustración, lettering y lema, sin cambios.
+- [x] Comparar las dos direcciones A/B: estudio realizado; ninguna adoptada.
+- [x] Documentar los estilos actuales sin incorporar las fuentes de A/B.
 - [ ] Identificar quién aprueba marca, contenidos técnicos y condiciones comerciales.
 - [ ] Elegir las primeras aplicaciones según frecuencia de uso.
-- [ ] Autorizar una siguiente fase de diseño; esta aprobación no está incluida en la creación de este borrador.
+- [ ] Priorizar y autorizar, si se necesitan, aplicaciones concretas de la identidad vigente; no hay rediseño pendiente por defecto.
 
 ## 15. Fuentes y control documental
 
-- [Manual vigente 1.0](corporate_identity.md): referencia técnica y activos actuales.
+- [Manual vigente 1.1](corporate_identity.md): logo conservado, paleta, estilos y activos actuales.
 - [Revisión documental aportada](revision%20corporate%20identity.md): diagnóstico de partida, no instrucciones de implementación ni aprobación automática de sus propuestas.
 - Conversación con el usuario del 11/11/2026: hipótesis estratégicas y preferencia expresa por el posicionamiento reproducido en el apartado 2.
+- Decisión expresa del usuario del 11/11/2026: conservar el logo actual; el estudio A/B no se adopta.
 - Configuración local de marca y recursos existentes: evidencia de lo implementado, no prueba independiente de todas las afirmaciones comerciales.
 
 | Versión | Fecha | Estado | Cambio |
 |---|---|---|---|
 | v0.2, revisión de mensajes | 11/11/2026 | Propuesta, pendiente de aprobación | Recoge los tres mensajes preferidos, el acompañamiento y la ficha ejecutiva; añade plazos de garantía comunicados por la empresa, conservando al menos el 85 % de la potencia nominal inicial a los 25 años, según confirmación de la empresa. |
+| v0.2, decisión visual | 11/11/2026 | Logo actual confirmado; estrategia pendiente | Sustituye la hipótesis de simplificación: se conserva el logo actual. A/B y sus fuentes no se adoptan. Referencias sincronizadas con el manual 1.1, sin cambiar web ni activos. |
 
-**Este documento crea una propuesta separada. No modifica `corporate_identity.md`, la web, los logotipos, las tipografías ni las condiciones de contratación.**
+**Este documento mantiene separada la propuesta estratégica de la decisión visual confirmada y del manual vigente. No modifica la web, los logotipos, las tipografías ni las condiciones de contratación.**

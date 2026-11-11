@@ -49,9 +49,9 @@ Pendiente contrastar certificados, garante, cobertura y condiciones de cada gara
 
 ## Reglas que conservamos
 
-- Paleta actual y evolución del logo sin perder reconocimiento. No se elige tipografía todavía.
-- Lema actual provisional; Eguzki Hotz es campaña temporal, no identidad permanente.
+- **Decisión visual confirmada:** se conserva el logo actual sin cambios, con su ilustración, lettering y lema. Paleta y tipografía de sistema actuales; reglas en el [manual vigente 1.1](corporate_identity.md).
+- Las dos propuestas visuales A/B y sus fuentes no se adoptan; se conservan como histórico. Eguzki Hotz sigue siendo campaña temporal, no parte del logo permanente.
 - Antes de resolución favorable: **«tu solicitud de ayuda Eguzki Hotz»**. Concesión y cobro son hitos distintos.
 - Optimizar ayudas no garantiza concesión ni importe. Gratuidad, renuncia y comisiones se documentan por servicio, separadas de la promesa de marca.
 
-**Para cerrar fase 1:** aprobar los tres mensajes y confirmar alcance, cierre y límites de posventa. Después, con permiso expreso, comparar dos direcciones de logo y tipografía. Sin modificaciones de identidad ni implementación por ahora.
+**Para cerrar fase 1:** aprobar los tres mensajes y confirmar alcance, cierre y límites de posventa. La comparación visual ya está cerrada: se mantiene el logo actual. La decisión sobre el logo no aprueba automáticamente la estrategia ni las condiciones comerciales; cualquier aplicación nueva requiere su propio alcance y permiso.

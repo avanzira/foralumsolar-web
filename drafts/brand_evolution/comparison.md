@@ -1,8 +1,10 @@
 # Foralum Solar — Comparación de dos propuestas de identidad
 
-**11/11/2026 · Fase de diseño · BORRADORES NO APROBADOS**
+**11/11/2026 · ESTUDIO CERRADO · PROPUESTAS A/B NO ADOPTADAS**
 
-Este estudio ejecuta el encargo de `docs/revision corporate identity.md`. Hay **exactamente dos direcciones**, A y B, y cinco variantes de logo en cada una. No se modifican originales, manual, web, CSS ni configuración de marca. Los archivos se conservan exclusivamente en `drafts/brand_evolution/`.
+**Decisión posterior del usuario:** «Me gusta más el logo actual, vamos a dejarlo como está». Se conserva la identidad ilustrada vigente; no se adoptan los logos, las fuentes ni las plantillas de A/B. La recomendación inicial del apartado 7 queda superada por esta decisión. Referencia de uso: [manual corporativo 1.1](../../docs/corporate_identity.md).
+
+Este estudio ejecutó el encargo de `docs/revision corporate identity.md`. Hay **exactamente dos direcciones**, A y B, y cinco variantes de logo en cada una. Durante su creación no se modificaron originales, manual, web, CSS ni configuración de marca. Sus entregables se conservan exclusivamente en `drafts/brand_evolution/`; esta revisión solo registra la decisión y actualiza la documentación asociada.
 
 ## Abrir primero
 
@@ -144,7 +146,9 @@ Valoración de estos bocetos, no resultado de un estudio con clientes ni de ensa
 
 Se mantiene exactamente la paleta del manual. No se atribuye al nuevo dibujo una mejora automática de accesibilidad, conversión o SEO. Los logotipos no sustituyen el contenido textual de la empresa.
 
-## 7. Recomendación del estudio
+## 7. Recomendación inicial del estudio — no adoptada
+
+**Histórico:** la valoración siguiente se conserva para trazabilidad. No es una instrucción vigente de desarrollo: la empresa ha elegido mantener el logo actual y no continuar con A ni B.
 
 **Recomiendo B como dirección para desarrollar**, si buscamos una identidad cotidiana más compacta, técnica y adaptable a cabeceras, documentos y perfiles. La reducción a arco + cuatro células hace que el símbolo se lea mejor en la prueba de 32 px y evita representar un equipo distinto por cada servicio futuro.
 
@@ -174,17 +178,16 @@ Además:
 
 - `index.html`: visor local, con referencia original incrustada sin alterarla.
 - `generate.py`: fuente del dibujo vectorial y las aplicaciones; requiere Pillow para métricas, ya disponible en el entorno temporal de trabajo. No instala nada ni escribe fuera de esta carpeta.
-- `validate.py` / `validation.json`: comprobaciones reproducibles y resultado final.
-- `source-integrity.json`: huellas de los archivos originales para verificar que siguen intactos.
+- `validate.py` / `validation.json`: comprobaciones y resultado al cerrar la creación del estudio, no una validación actual de documentos revisados después.
+- `source-integrity.json`: huellas de la instantánea de partida. Se conserva sin reescribir; las actualizaciones documentales posteriores autorizadas pueden diferir de esas huellas sin que se hayan modificado los logos ni la web.
 - `fonts/`: dos fuentes variables originales y sus licencias.
 - `provenance.json`: procedencia y huellas de los binarios tipográficos incluidos.
 
-## 9. Cómo revisar y qué decidir después
+## 9. Consulta del histórico y límites de uso
 
-1. Abrir las dos presentaciones a la misma escala.
-2. Comparar primero el nombre y el símbolo; después cabecera, presupuesto y favicon real.
-3. Valorar reconocimiento de marca frente a síntesis y facilidad de uso.
-4. Elegir A o B, o dar correcciones concretas sobre una de ellas.
-5. Solo con permiso posterior, desarrollar el sistema final y planificar la implantación. **No publicar ni sustituir logos al elegir una preferencia.**
+1. Las láminas pueden consultarse para conocer lo que se comparó; no son recursos vigentes.
+2. No hay una elección A/B pendiente ni una fase de rediseño autorizada.
+3. Para piezas nuevas, utilizar el logo actual y los estilos del manual vigente.
+4. No publicar, sustituir logos ni trasladar fuentes, símbolos o plantillas de este archivo a materiales comerciales sin una nueva decisión expresa.
 
-Reproducción local opcional: ejecutar `generate.py` con un Python que ya tenga Pillow. Los PNG requieren renderizar los SVG con las fuentes cargadas; el SVG A4 debe rasterizarse usando su viewBox a 840 × 1188 para reproducir la vista adjunta. Los PNG existentes permiten revisar todo sin instalar dependencias.
+Reproducción técnica del estudio original, no paso pendiente: `generate.py` requiere un Python que ya tenga Pillow. Los PNG requieren renderizar los SVG con las fuentes cargadas; el SVG A4 debe rasterizarse usando su viewBox a 840 × 1188 para reproducir la vista adjunta. Los PNG existentes permiten consultar todo sin instalar dependencias. El generador conserva la versión inicial del estudio; si se vuelve a ejecutar, revisar las salidas y conservar este estado documental de «no adoptado», sin trasladarlo a producción.
