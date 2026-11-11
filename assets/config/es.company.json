@@ -25,7 +25,7 @@
   },
   "hero": {
     "eyebrow": "TODO {{area_upper}} · INSTALACIONES EN {{installation_year}}",
-    "lead": "Primero solicitamos tu ayuda. Cuando esté aprobada, tú decides si instalas. Gratis y sin compromiso.",
+    "lead": "Primero solicitamos tu subvención Eguzki Hotz. Cuando esté aprobada, tú decides si instalas. Gratis y sin compromiso.",
     "image_alt": "Paneles solares de una instalación real de Foralum Solar en Eskoriatza",
     "image": "assets/img/projects/residencial/Eskoriatza/eskoriatza-instalacion-1-fotovoltaica-05.webp",
     "title_prefix": "Ya están disponibles las ayudas",
@@ -71,7 +71,7 @@
   },
   "workflow": [
     {
-      "title": "Solicitamos tu ayuda",
+      "title": "Solicitamos tu subvención Eguzki Hotz",
       "description": "Preparamos y tramitamos tu solicitud de ayudas Eguzki Hotz de forma gratuita. Sin compromiso de instalar."
     },
     {
