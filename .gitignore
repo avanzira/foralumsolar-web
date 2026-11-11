@@ -1,0 +1,11 @@
+node_modules/
+.playwright/
+.playwright-cli/
+output/
+__pycache__/
+*.pyc
+.env
+.env.*
+.aws/
+.codex/
+.agents/

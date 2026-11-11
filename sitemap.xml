@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://foralumsolar.es/</loc>
-    <priority>1.00</priority>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://foralumsolar.es/</loc></url>
+  <url><loc>https://foralumsolar.es/proyectos/durango/</loc></url>
+  <url><loc>https://foralumsolar.es/proyectos/ermua/</loc></url>
+  <url><loc>https://foralumsolar.es/proyectos/eskoriatza/</loc></url>
+  <url><loc>https://foralumsolar.es/proyectos/mallabia/</loc></url>
+  <url><loc>https://foralumsolar.es/proyectos/maruri-jatabe/</loc></url>
+  <url><loc>https://foralumsolar.es/proyectos/plentzia/</loc></url>
 </urlset>

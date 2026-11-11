@@ -1,0 +1,8 @@
+{
+  "name": "foralum-solar",
+  "private": true,
+  "scripts": {
+    "build": "python3 scripts/build-site.py",
+    "test": "python3 scripts/check-site.py"
+  }
+}

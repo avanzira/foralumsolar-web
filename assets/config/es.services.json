@@ -1,7 +1,7 @@
 {
   "service_id": 1,
   "company_id": 1,
-  "lead": "Ejecutamos instalaciones fotovoltaicas y nos ocupamos de la gestión de ayudas.",
+  "lead": "Energía solar en el orden correcto: tu casa, tus baterías y tu vehículo.",
   "sections": [
     {
       "id": 1,
@@ -13,26 +13,50 @@
         {
           "id": 1,
           "section_id": 1,
-          "name": "Instalaciones fotovoltaicas",
-          "slug": "instalaciones-fotovoltaicas",
-          "description": "Soluciones para residencial, industrial y administraciones públicas, con diseño, instalación y puesta en marcha.",
-          "briefing": "Estudio y propuesta técnica. Montaje profesional y seguro. Componentes Tier 1 y máxima garantía.",
-          "image": null,
-          "alt": null,
-          "date": null,
-          "date_label": null
+          "name": "Fotovoltaica y baterías",
+          "slug": "servicio-1",
+          "description": "Nuestra propuesta estándar: 10 kWp de paneles y 48 kWh de almacenamiento. Estudiamos cada vivienda para ajustar el sistema a sus necesidades.",
+          "briefing": "Primeras marcas, cableado sobredimensionado y gestión de carga y descarga orientada a prolongar la vida útil de la instalación."
         },
         {
           "id": 2,
           "section_id": 1,
-          "name": "Gestión de subvenciones (EVE e IDAE)",
-          "slug": "gestion-de-subvenciones-eve-idae",
-          "description": "Tramitamos ayudas para autoconsumo y almacenamiento.",
-          "briefing": "Asesoramiento sobre convocatorias. Preparación y presentación de documentación. Seguimiento hasta resolución.",
-          "image": null,
-          "alt": null,
-          "date": null,
-          "date_label": null
+          "name": "Respaldo ante apagones",
+          "slug": "servicio-2",
+          "description": "Siempre instalamos un conmutador para que el sistema pueda funcionar en modo backup cuando falla la red.",
+          "briefing": "La potencia, autonomía y los consumos que pueden mantenerse dependen de la configuración y de la carga disponible en las baterías."
+        },
+        {
+          "id": 3,
+          "section_id": 1,
+          "name": "Cargadores de vehículo eléctrico",
+          "slug": "servicio-3",
+          "description": "Instalamos tu punto de recarga en casa y estudiamos su integración con la producción fotovoltaica.",
+          "briefing": "Aprovecha tu energía solar también para cargar tu vehículo eléctrico."
+        },
+        {
+          "id": 4,
+          "section_id": 1,
+          "name": "Solicitud gratuita de ayudas",
+          "slug": "servicio-4",
+          "description": "Preparamos y tramitamos la solicitud de ayuda para nuestras instalaciones, sin coste y sin compromiso de instalar.",
+          "briefing": "Tras la aprobación, puedes decidir instalar o renunciar. La concesión depende del organismo competente y del cumplimiento de las bases."
+        },
+        {
+          "id": 5,
+          "section_id": 1,
+          "name": "Revisión de ayudas denegadas",
+          "slug": "servicio-5",
+          "description": "¿Otra empresa instaló tu sistema y te han denegado la ayuda? Revisamos el expediente y estudiamos las vías disponibles para intentar recuperarla.",
+          "briefing": "Servicio independiente de gestión documental, sujeto a viabilidad, plazos y comisión acordada previamente. No garantizamos la recuperación ni la concesión."
+        },
+        {
+          "id": 6,
+          "section_id": 1,
+          "name": "Legalización y excedentes",
+          "slug": "servicio-6",
+          "description": "Tras la puesta en marcha, probamos la instalación y gestionamos su legalización y la compensación de excedentes.",
+          "briefing": "Los trámites posteriores tienen sus propios plazos, sujetos a administraciones, distribuidora y comercializadora."
         }
       ]
     }

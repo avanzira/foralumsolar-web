@@ -3,7 +3,7 @@
   "brand": {
     "name": "Foralum Solar",
     "title": "FORALUM SOLAR",
-    "logo_src": "assets/img/brand/foralumSolar.png",
+    "logo_src": "assets/img/brand/foralum-azul.webp",
     "logo_alt": "Logo de Foralum Solar"
   },
   "contact_info": {
@@ -16,10 +16,10 @@
     "contact_action": "https://formspree.io/f/mvzzrwej",
     "contact_subject": "Nuevo contacto desde Foralum Solar"
   },
-  "zones_label": "Euskadi y Cuenca",
+  "zones_label": "Todo Euskadi",
   "meta": {
-    "title": "Foralum Solar | Especialistas en fotovoltaica (Euskadi y Cuenca)",
-    "description": "Foralum Solar: especialistas en instalaciones fotovoltaicas y gestión de subvenciones (EVE e IDAE). Actuamos en Euskadi y Cuenca. Contacto por WhatsApp, teléfono o email.",
+    "title": "Foralum Solar | Fotovoltaica y baterías en todo Euskadi",
+    "description": "Ayudas Eguzki Hotz y fotovoltaica en Euskadi. Propuesta de 10 kWp y 48 kWh de baterías, con backup. Solicitud de ayuda gratuita y sin compromiso.",
     "og_image": "https://foralumsolar.es/assets/img/hero/hero-1200.webp",
     "og_image_alt": "Instalación fotovoltaica en cubierta con paneles solares"
   },
@@ -27,24 +27,10 @@
     "canonical_url": "https://foralumsolar.es/"
   },
   "hero": {
-    "eyebrow": "Euskadi y Cuenca",
-    "title": "Especialistas en fotovoltaica",
-    "lead": "Instalaciones fotovoltaicas para residencial, industrial y administraciones públicas. Máximas garantías del mercado y proveedores Tier 1.",
-    "kpis": [
-      {
-        "title": "Garantía y calidad",
-        "text": "Componentes Tier 1 y acabados profesionales"
-      },
-      {
-        "title": "Gestión de ayudas",
-        "text": "Tramitación de subvenciones EVE e IDAE"
-      },
-      {
-        "title": "Ámbito de actuación",
-        "text": "Euskadi y Cuenca"
-      }
-    ],
-    "image_alt": "Instalación fotovoltaica en cubierta con paneles solares"
+    "eyebrow": "TODO EUSKADI · INSTALACIONES EN 2027",
+    "title": "Ya están disponibles las ayudas Eguzki Hotz",
+    "lead": "Primero solicitamos tu ayuda. Cuando esté aprobada, tú decides si instalas. Gratis y sin compromiso.",
+    "image_alt": "Paneles solares de una instalación real de Foralum Solar en Eskoriatza"
   },
   "about": {
     "lead": "Somos especialistas en instalaciones fotovoltaicas, con más de 10 años de experiencia. Sólo trabajamos con proveedores de la máxima calidad, Tier1.",
@@ -63,25 +49,32 @@
     "lead": "Algunos ejemplos representativos por categoría. Si quieres, te enseñamos casos similares al tuyo y te orientamos sobre la mejor solución."
   },
   "contact": {
-    "lead": "Contacto directo por WhatsApp, teléfono o email. Actuamos en Euskadi y Cuenca.",
+    "lead": "Contacto directo. Instalamos en todo Euskadi.",
     "quick_title": "Contacto rápido",
-    "quick_note": "Garantías: máximas garantías del mercado, proveedores Tier 1.",
+    "quick_note": "Primeras marcas, cableado sobredimensionado y gestión de carga y descarga.",
     "contact_link_label": "Ir a contacto"
   },
   "footer": {
-    "company_text": "Especialistas en instalaciones fotovoltaicas y gestión de subvenciones (EVE e IDAE). Actuamos en Euskadi y Cuenca con proveedores Tier 1 y máximas garantías.",
-    "copyright": "© 2025 Foralum Solar. Todos los derechos reservados."
+    "company_text": "Fotovoltaica, almacenamiento y gestión documental de ayudas. Instalaciones en todo Euskadi.",
+    "copyright": "© 2026 Foralum Solar. Todos los derechos reservados."
   },
   "locations": [
     {
       "label": "Sede",
       "contact_line": "Ronda Sur 29, 16200 Motilla del Palancar (Cuenca)",
-      "footer_lines": ["Ronda Sur 29", "16200 Motilla del Palancar", "Cuenca"]
+      "footer_lines": [
+        "Ronda Sur 29",
+        "16200 Motilla del Palancar",
+        "Cuenca"
+      ]
     },
     {
       "label": "Delegación Euskadi",
       "contact_line": "Bista-Eder Kalea 10, 20600 Eibar",
-      "footer_lines": ["Bista-Eder Kalea 10", "20600 Eibar"]
+      "footer_lines": [
+        "Bista-Eder Kalea 10",
+        "20600 Eibar"
+      ]
     }
   ],
   "sections": {
